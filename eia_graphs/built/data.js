@@ -1,34 +1,7 @@
-interface GenerationRecord {
-    period: string;
-    location: string;
-    stateDescription: string;
-    sectorid: string;
-    sectorDescription: string;
-    fueltypeid: string;
-    fuelTypeDescription: string;
-    generation: string;
-    "generation-units": string;
-}
-
-interface ResponseData {
-    total: string;
-    dateFormat: string;
-    frequency: string;
-    data: GenerationRecord[];
-    description: string;
-}
-
-interface RawDataStructure {
-    response: ResponseData;
-    request: null;
-    apiVersion: string;
-    ExcelAddInVersion: string;
-}
-
-const rawData: RawDataStructure = deepFreeze(
-{
+"use strict";
+const rawData = deepFreeze({
     "response": {
-        "total": "1662",
+        "total": "1692",
         "dateFormat": "YYYY-MM",
         "frequency": "monthly",
         "data": [
@@ -8642,7 +8615,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "91993.79708",
+                "generation": "91995.34466",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -8708,7 +8681,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "76759.55008",
+                "generation": "76762.44559",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -8774,7 +8747,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "79016.51842",
+                "generation": "79019.94121",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -8840,7 +8813,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "77636.06701",
+                "generation": "77639.03655",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -8906,7 +8879,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "90064.07401",
+                "generation": "90065.18023",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -8972,7 +8945,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "99436.28303",
+                "generation": "99438.23153",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9038,7 +9011,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "116149.91114",
+                "generation": "116152.08776",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9104,7 +9077,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "123483.55735",
+                "generation": "123485.13973",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9170,7 +9143,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "107707.9545",
+                "generation": "107710.04922",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9236,7 +9209,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "98765.27381",
+                "generation": "98766.95492",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9302,7 +9275,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "85426.96785",
+                "generation": "85429.31139",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9368,7 +9341,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "92190.79008",
+                "generation": "92193.17958",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9434,7 +9407,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "102933.7356",
+                "generation": "102937.31634",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9500,7 +9473,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "92340.1447",
+                "generation": "92465.1487",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9566,7 +9539,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "100513.32126",
+                "generation": "100640.74626",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9632,7 +9605,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "93785.33172",
+                "generation": "93834.87972",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9698,7 +9671,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "102615.07985",
+                "generation": "102723.42285",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9764,7 +9737,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "122595.35802",
+                "generation": "122685.42002",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9830,7 +9803,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "142354.52462",
+                "generation": "142476.68962",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9896,7 +9869,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "140279.33234",
+                "generation": "140411.46334",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9962,7 +9935,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "124246.04269",
+                "generation": "124320.95169",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10028,7 +10001,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "110911.51675",
+                "generation": "111016.23075",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10094,7 +10067,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "103137.92413",
+                "generation": "103270.51113",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10160,7 +10133,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "110886.49665",
+                "generation": "111001.92065",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10292,7 +10265,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "99613.7373",
+                "generation": "99749.7573",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10358,7 +10331,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "105087.29083",
+                "generation": "105130.47583",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10424,7 +10397,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "100007.94801",
+                "generation": "100105.80001",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10490,7 +10463,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "111483.50884",
+                "generation": "111571.84984",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10556,7 +10529,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "132438.44804",
+                "generation": "132566.21604",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10622,7 +10595,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "152630.72378",
+                "generation": "152793.01578",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10688,7 +10661,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "155823.59562",
+                "generation": "155989.94762",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10754,7 +10727,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "126623.06834",
+                "generation": "126703.77934",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10886,7 +10859,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "94955.16065",
+                "generation": "94964.15865",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10952,7 +10925,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "97401.05802",
+                "generation": "97453.52702",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11018,7 +10991,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "96618.79297",
+                "generation": "96707.81097",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11084,7 +11057,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "83745.29531",
+                "generation": "83814.61931",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11150,7 +11123,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "96133.90923",
+                "generation": "96274.44723",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11216,7 +11189,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "89456.46107",
+                "generation": "89563.73007",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11282,7 +11255,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "99075.06292",
+                "generation": "99129.86792",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11348,7 +11321,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "118228.67698",
+                "generation": "118344.46898",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11414,7 +11387,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "147976.92679",
+                "generation": "148089.29079",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11480,7 +11453,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "142334.3983",
+                "generation": "142441.0883",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11546,7 +11519,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "119095.29493",
+                "generation": "119191.14793",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11612,7 +11585,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "107824.44168",
+                "generation": "107893.36568",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11678,7 +11651,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "95929.38181",
+                "generation": "96073.34781",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11744,7 +11717,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "112492.81583",
+                "generation": "112648.30983",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11810,7 +11783,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "111389.53098",
+                "generation": "111538.60398",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11876,7 +11849,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "99603.97296",
+                "generation": "99767.40711",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11942,7 +11915,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "107682.14989",
+                "generation": "107900.38589",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12008,7 +11981,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "99469.59136",
+                "generation": "99770.09636",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12074,7 +12047,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "116451.24647",
+                "generation": "116731.90247",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12140,7 +12113,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "131917.65972",
+                "generation": "132176.98272",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12206,7 +12179,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "165920.67989",
+                "generation": "166247.04589",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12272,7 +12245,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "162977.24342",
+                "generation": "163301.63642",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12338,7 +12311,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "142889.88615",
+                "generation": "143189.54415",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12404,7 +12377,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "124158.24146",
+                "generation": "124296.44846",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12470,7 +12443,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "109212.75449",
+                "generation": "109310.13149",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12536,7 +12509,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "110922.47428",
+                "generation": "111075.59528",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12602,7 +12575,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "122613.35256",
+                "generation": "122832.95356",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12668,7 +12641,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "113089.54488",
+                "generation": "113344.79272",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12734,7 +12707,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "116898.64917",
+                "generation": "117144.69417",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12800,7 +12773,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "105006.27217",
+                "generation": "105296.31417",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12866,7 +12839,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "118112.88634",
+                "generation": "118350.66134",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12932,7 +12905,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "138845.17876",
+                "generation": "139096.45976",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12998,7 +12971,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "173139.92636",
+                "generation": "173467.00736",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13064,7 +13037,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "176115.63714",
+                "generation": "176417.59814",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13130,7 +13103,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "150809.00127",
+                "generation": "151050.10227",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13196,7 +13169,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "131871.58222",
+                "generation": "132037.34222",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13262,7 +13235,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "118957.002",
+                "generation": "119005.262",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13328,7 +13301,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "132946.235",
+                "generation": "133080.746",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13394,7 +13367,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "137071.62492",
+                "generation": "137239.20271",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13460,7 +13433,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "129023.23692",
+                "generation": "129169.99222",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13526,7 +13499,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "126952.0729",
+                "generation": "127233.96375",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13592,7 +13565,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "111102.71204",
+                "generation": "111365.87702",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13658,7 +13631,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "117827.19651",
+                "generation": "118069.90383",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13724,7 +13697,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "143699.88461",
+                "generation": "143921.96112",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13790,7 +13763,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "182197.0629",
+                "generation": "182505.39105",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13856,7 +13829,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "174483.29183",
+                "generation": "174737.95593",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13922,7 +13895,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "142176.62844",
+                "generation": "142410.37849",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13988,7 +13961,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "132159.36294",
+                "generation": "132330.32556",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -14054,7 +14027,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "110607.74219",
+                "generation": "110760.59798",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -14120,7 +14093,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "128684.53121",
+                "generation": "128862.56835",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17332,7 +17305,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
-                "generation": "83153.25455",
+                "generation": "82936.7173",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17343,7 +17316,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "HYC",
                 "fuelTypeDescription": "conventional hydroelectric",
-                "generation": "21431.14404",
+                "generation": "20623.81176",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17354,7 +17327,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "158104.35373",
+                "generation": "159248.58925",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17365,7 +17338,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NUC",
                 "fuelTypeDescription": "nuclear",
-                "generation": "71738.938",
+                "generation": "71945.118",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17376,7 +17349,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "TSN",
                 "fuelTypeDescription": "estimated total solar",
-                "generation": "20850.53643",
+                "generation": "21123.49804",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17387,7 +17360,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "WND",
                 "fuelTypeDescription": "wind",
-                "generation": "43600.06416",
+                "generation": "42711.34202",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17398,7 +17371,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
-                "generation": "62306.02395",
+                "generation": "62127.87907",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17409,7 +17382,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "HYC",
                 "fuelTypeDescription": "conventional hydroelectric",
-                "generation": "19543.3146",
+                "generation": "18852.48002",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17420,7 +17393,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "132485.33982",
+                "generation": "133815.52187",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17431,7 +17404,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NUC",
                 "fuelTypeDescription": "nuclear",
-                "generation": "61828.502",
+                "generation": "61828.505",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17442,7 +17415,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "TSN",
                 "fuelTypeDescription": "estimated total solar",
-                "generation": "22252.98967",
+                "generation": "22496.35753",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17453,7 +17426,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "WND",
                 "fuelTypeDescription": "wind",
-                "generation": "39346.22162",
+                "generation": "38725.9328",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17464,7 +17437,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
-                "generation": "49215.22407",
+                "generation": "49120.64181",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17475,7 +17448,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "HYC",
                 "fuelTypeDescription": "conventional hydroelectric",
-                "generation": "22450.5158",
+                "generation": "22699.906",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17486,7 +17459,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "118890.24044",
+                "generation": "119292.96371",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17497,7 +17470,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NUC",
                 "fuelTypeDescription": "nuclear",
-                "generation": "62456.661",
+                "generation": "62456.669",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17508,7 +17481,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "TSN",
                 "fuelTypeDescription": "estimated total solar",
-                "generation": "31199.05986",
+                "generation": "31713.51764",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17519,7 +17492,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "WND",
                 "fuelTypeDescription": "wind",
-                "generation": "50591.46731",
+                "generation": "49673.11931",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17530,7 +17503,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
-                "generation": "45526.36037",
+                "generation": "45545.41592",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17541,7 +17514,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "HYC",
                 "fuelTypeDescription": "conventional hydroelectric",
-                "generation": "22839.22305",
+                "generation": "23472.70391",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17552,7 +17525,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "115290.32184",
+                "generation": "114975.83966",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17563,7 +17536,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NUC",
                 "fuelTypeDescription": "nuclear",
-                "generation": "57892.519",
+                "generation": "57892.542",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17574,7 +17547,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "TSN",
                 "fuelTypeDescription": "estimated total solar",
-                "generation": "35538.17397",
+                "generation": "35992.89692",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17585,7 +17558,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "WND",
                 "fuelTypeDescription": "wind",
-                "generation": "45875.75116",
+                "generation": "45482.79584",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17596,7 +17569,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
-                "generation": "48778.18686",
+                "generation": "48565.73276",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17607,7 +17580,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "HYC",
                 "fuelTypeDescription": "conventional hydroelectric",
-                "generation": "24355.92802",
+                "generation": "25471.24347",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17618,7 +17591,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "135706.05619",
+                "generation": "135767.94229",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17629,7 +17602,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NUC",
                 "fuelTypeDescription": "nuclear",
-                "generation": "62144.818",
+                "generation": "62144.786",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17640,7 +17613,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "TSN",
                 "fuelTypeDescription": "estimated total solar",
-                "generation": "39051.13949",
+                "generation": "39566.46314",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17651,7 +17624,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "WND",
                 "fuelTypeDescription": "wind",
-                "generation": "36872.98337",
+                "generation": "37127.48021",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17662,7 +17635,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
-                "generation": "64501.54129",
+                "generation": "64293.90836",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17673,7 +17646,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "HYC",
                 "fuelTypeDescription": "conventional hydroelectric",
-                "generation": "22159.23746",
+                "generation": "22908.91209",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17684,7 +17657,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "165754.84569",
+                "generation": "166329.71013",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17695,7 +17668,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NUC",
                 "fuelTypeDescription": "nuclear",
-                "generation": "66222.276",
+                "generation": "66222.292",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17706,7 +17679,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "TSN",
                 "fuelTypeDescription": "estimated total solar",
-                "generation": "41457.68316",
+                "generation": "42001.84242",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17717,7 +17690,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "WND",
                 "fuelTypeDescription": "wind",
-                "generation": "35776.4113",
+                "generation": "36106.61187",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17728,7 +17701,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
-                "generation": "80260.24034",
+                "generation": "80015.19521",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17739,7 +17712,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "HYC",
                 "fuelTypeDescription": "conventional hydroelectric",
-                "generation": "19981.99708",
+                "generation": "20370.28653",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17750,7 +17723,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "202877.78084",
+                "generation": "201935.22612",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17761,7 +17734,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NUC",
                 "fuelTypeDescription": "nuclear",
-                "generation": "70781.33",
+                "generation": "70784.334",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17772,7 +17745,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "TSN",
                 "fuelTypeDescription": "estimated total solar",
-                "generation": "43281.13838",
+                "generation": "43928.86146",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17783,7 +17756,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "WND",
                 "fuelTypeDescription": "wind",
-                "generation": "31810.12879",
+                "generation": "31889.60759",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17794,7 +17767,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
-                "generation": "69728.03343",
+                "generation": "69563.49371",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17805,7 +17778,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "HYC",
                 "fuelTypeDescription": "conventional hydroelectric",
-                "generation": "20097.96822",
+                "generation": "19215.55862",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17816,7 +17789,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "193757.9859",
+                "generation": "194325.49151",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17827,7 +17800,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NUC",
                 "fuelTypeDescription": "nuclear",
-                "generation": "70705.131",
+                "generation": "70705.118",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17838,7 +17811,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "TSN",
                 "fuelTypeDescription": "estimated total solar",
-                "generation": "41127.90884",
+                "generation": "41777.55714",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17849,7 +17822,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "WND",
                 "fuelTypeDescription": "wind",
-                "generation": "27306.83469",
+                "generation": "27661.11049",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17860,7 +17833,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
-                "generation": "58301.93173",
+                "generation": "58161.40218",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17871,7 +17844,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "HYC",
                 "fuelTypeDescription": "conventional hydroelectric",
-                "generation": "15284.79165",
+                "generation": "15000.283",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17882,7 +17855,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "168838.54284",
+                "generation": "169039.55697",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17893,7 +17866,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NUC",
                 "fuelTypeDescription": "nuclear",
-                "generation": "65457.826",
+                "generation": "65457.803",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17904,7 +17877,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "TSN",
                 "fuelTypeDescription": "estimated total solar",
-                "generation": "36325.43095",
+                "generation": "36717.723",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17915,7 +17888,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "WND",
                 "fuelTypeDescription": "wind",
-                "generation": "25672.70784",
+                "generation": "26045.64437",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17926,7 +17899,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
-                "generation": "54018.85287",
+                "generation": "53735.36054",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17937,7 +17910,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "HYC",
                 "fuelTypeDescription": "conventional hydroelectric",
-                "generation": "16544.58103",
+                "generation": "14815.23019",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17948,7 +17921,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "145070.32956",
+                "generation": "143762.83986",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17959,7 +17932,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NUC",
                 "fuelTypeDescription": "nuclear",
-                "generation": "59222.248",
+                "generation": "59329.106",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17970,7 +17943,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "TSN",
                 "fuelTypeDescription": "estimated total solar",
-                "generation": "32194.50879",
+                "generation": "32645.46143",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17981,7 +17954,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "WND",
                 "fuelTypeDescription": "wind",
-                "generation": "39533.58109",
+                "generation": "39518.40701",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17992,7 +17965,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
-                "generation": "54489.78643",
+                "generation": "54248.15979",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18003,7 +17976,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "HYC",
                 "fuelTypeDescription": "conventional hydroelectric",
-                "generation": "18414.54688",
+                "generation": "16391.71315",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18014,7 +17987,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "132432.20914",
+                "generation": "132111.19019",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18025,7 +17998,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NUC",
                 "fuelTypeDescription": "nuclear",
-                "generation": "63809.357",
+                "generation": "63910.927",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18036,7 +18009,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "TSN",
                 "fuelTypeDescription": "estimated total solar",
-                "generation": "24579.51455",
+                "generation": "24541.52239",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18047,7 +18020,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "WND",
                 "fuelTypeDescription": "wind",
-                "generation": "40956.79915",
+                "generation": "40137.71759",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18058,7 +18031,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
-                "generation": "66871.2752",
+                "generation": "66614.58513",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18069,7 +18042,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "HYC",
                 "fuelTypeDescription": "conventional hydroelectric",
-                "generation": "23919.96173",
+                "generation": "21480.44704",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18080,7 +18053,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "148827.69501",
+                "generation": "149926.87494",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18091,7 +18064,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NUC",
                 "fuelTypeDescription": "nuclear",
-                "generation": "72521.112",
+                "generation": "72627.192",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18102,7 +18075,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "TSN",
                 "fuelTypeDescription": "estimated total solar",
-                "generation": "20961.77552",
+                "generation": "20837.70368",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18113,7 +18086,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "WND",
                 "fuelTypeDescription": "wind",
-                "generation": "47047.65926",
+                "generation": "46496.86292",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18124,7 +18097,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
-                "generation": "72502.66005",
+                "generation": "72396.07647",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18135,7 +18108,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "HYC",
                 "fuelTypeDescription": "conventional hydroelectric",
-                "generation": "27909.38846",
+                "generation": "27213.97639",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18146,7 +18119,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "152542.02388",
+                "generation": "152584.14833",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18157,7 +18130,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NUC",
                 "fuelTypeDescription": "nuclear",
-                "generation": "73250.911",
+                "generation": "73356.381",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18168,7 +18141,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "TSN",
                 "fuelTypeDescription": "estimated total solar",
-                "generation": "24036.06753",
+                "generation": "24418.68003",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18179,7 +18152,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "WND",
                 "fuelTypeDescription": "wind",
-                "generation": "44433.71775",
+                "generation": "44442.03046",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18190,7 +18163,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
-                "generation": "55858.52454",
+                "generation": "55695.75363",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18201,7 +18174,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "HYC",
                 "fuelTypeDescription": "conventional hydroelectric",
-                "generation": "22462.024",
+                "generation": "22210.58888",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18212,7 +18185,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "132885.87494",
+                "generation": "132826.0448",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18223,7 +18196,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NUC",
                 "fuelTypeDescription": "nuclear",
-                "generation": "62384.185",
+                "generation": "62422.722",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18234,7 +18207,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "TSN",
                 "fuelTypeDescription": "estimated total solar",
-                "generation": "27738.60531",
+                "generation": "28099.27968",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18245,7 +18218,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "WND",
                 "fuelTypeDescription": "wind",
-                "generation": "39707.24116",
+                "generation": "39566.66888",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18256,7 +18229,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
-                "generation": "44131.5401",
+                "generation": "43696.27772",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18267,7 +18240,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "HYC",
                 "fuelTypeDescription": "conventional hydroelectric",
-                "generation": "26921.52562",
+                "generation": "26826.10093",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18278,7 +18251,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NGO",
                 "fuelTypeDescription": "natural gas & other gases",
-                "generation": "128250.56685",
+                "generation": "128745.85701",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18289,7 +18262,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "NUC",
                 "fuelTypeDescription": "nuclear",
-                "generation": "62095.885",
+                "generation": "62124.18",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18300,7 +18273,7 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "TSN",
                 "fuelTypeDescription": "estimated total solar",
-                "generation": "37953.03026",
+                "generation": "38415.61774",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18311,13 +18284,343 @@ const rawData: RawDataStructure = deepFreeze(
                 "sectorDescription": "All Sectors",
                 "fueltypeid": "WND",
                 "fuelTypeDescription": "wind",
-                "generation": "52219.08743",
+                "generation": "52358.61546",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "COW",
+                "fuelTypeDescription": "all coal products",
+                "generation": "39660.55815",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "HYC",
+                "fuelTypeDescription": "conventional hydroelectric",
+                "generation": "21725.5729",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "NGO",
+                "fuelTypeDescription": "natural gas & other gases",
+                "generation": "124580.21796",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "NUC",
+                "fuelTypeDescription": "nuclear",
+                "generation": "57373.01",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "TSN",
+                "fuelTypeDescription": "estimated total solar",
+                "generation": "40742.91636",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "WND",
+                "fuelTypeDescription": "wind",
+                "generation": "49033.62986",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "COW",
+                "fuelTypeDescription": "all coal products",
+                "generation": "45048.75159",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "HYC",
+                "fuelTypeDescription": "conventional hydroelectric",
+                "generation": "21801.22195",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "NGO",
+                "fuelTypeDescription": "natural gas & other gases",
+                "generation": "138090.90277",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "NUC",
+                "fuelTypeDescription": "nuclear",
+                "generation": "65135.591",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "TSN",
+                "fuelTypeDescription": "estimated total solar",
+                "generation": "47039.37909",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "WND",
+                "fuelTypeDescription": "wind",
+                "generation": "41052.45653",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "COW",
+                "fuelTypeDescription": "all coal products",
+                "generation": "55534.4346",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "HYC",
+                "fuelTypeDescription": "conventional hydroelectric",
+                "generation": "23127.24351",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "NGO",
+                "fuelTypeDescription": "natural gas & other gases",
+                "generation": "163630.71082",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "NUC",
+                "fuelTypeDescription": "nuclear",
+                "generation": "68786.11",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "TSN",
+                "fuelTypeDescription": "estimated total solar",
+                "generation": "49241.1165",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "WND",
+                "fuelTypeDescription": "wind",
+                "generation": "41707.39694",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "COW",
+                "fuelTypeDescription": "all coal products",
+                "generation": "75639.31679",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "HYC",
+                "fuelTypeDescription": "conventional hydroelectric",
+                "generation": "19447.28345",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "NGO",
+                "fuelTypeDescription": "natural gas & other gases",
+                "generation": "205870.49035",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "NUC",
+                "fuelTypeDescription": "nuclear",
+                "generation": "71171.673",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "TSN",
+                "fuelTypeDescription": "estimated total solar",
+                "generation": "51956.41702",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "WND",
+                "fuelTypeDescription": "wind",
+                "generation": "31888.5227",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "COW",
+                "fuelTypeDescription": "all coal products",
+                "generation": "70937.35658",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "HYC",
+                "fuelTypeDescription": "conventional hydroelectric",
+                "generation": "18587.62555",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "NGO",
+                "fuelTypeDescription": "natural gas & other gases",
+                "generation": "210426.01686",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "NUC",
+                "fuelTypeDescription": "nuclear",
+                "generation": "70661.112",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "TSN",
+                "fuelTypeDescription": "estimated total solar",
+                "generation": "49206.0911",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "WND",
+                "fuelTypeDescription": "wind",
+                "generation": "33317.43101",
                 "generation-units": "thousand megawatthours"
             }
         ],
         "description": "Monthly and annual electric power operations by state, sector, and energy source.\n    Source: Form EIA-923"
     },
     "request": null,
-    "apiVersion": "2.1.12",
+    "apiVersion": "2.1.14",
     "ExcelAddInVersion": "2.1.0"
 });

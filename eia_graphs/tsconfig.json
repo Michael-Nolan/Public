@@ -5,7 +5,6 @@
         "process_data.ts",
         "plot.ts"
     ],
-
     "compilerOptions": {
         "outDir": "./built",
         "target": "es2024",
@@ -23,9 +22,6 @@
         "noImplicitReturns": true,
         // Ensure overrides are intentional
         "noImplicitOverride": true,
-        // Module resolution strictness
-        "allowSyntheticDefaultImports": false,
-        "esModuleInterop": false,
         "forceConsistentCasingInFileNames": true,
         // Deprecated code detection
         "noUncheckedSideEffectImports": true,
