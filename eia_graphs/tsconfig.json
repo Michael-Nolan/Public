@@ -8,6 +8,8 @@
     "compilerOptions": {
         "outDir": "./built",
         "target": "es2024",
+        // Don't write built/*.js if there are type errors
+        "noEmitOnError": true,
         // Enable all strict type checking options
         "strict": true,
         // Additional strict checks not included in "strict"

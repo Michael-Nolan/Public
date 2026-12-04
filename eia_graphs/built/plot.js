@@ -1,35 +1,22 @@
 "use strict";
-function plotNetGen(name, data, plotTitle) {
-    data = structuredClone(data);
-    let dd = [];
-    data.forEach((value, key) => {
-        value["type"] = "scatter";
-        dd.push(value);
+function toTraces(data, extra = {}) {
+    const traces = [];
+    structuredClone(data).forEach((value) => {
+        traces.push({ ...value, type: "scatter", ...extra });
     });
-    Plotly.newPlot(name, dd, buildLayout(name, plotTitle), makePlotConfig());
+    return traces;
+}
+function plotNetGen(name, data, plotTitle) {
+    Plotly.newPlot(name, toTraces(data), buildLayout(name, plotTitle), makePlotConfig());
 }
 function plotPercentGen(name, data, plotTitle) {
-    data = structuredClone(data);
-    let dd = [];
-    data.forEach((value, key) => {
-        value["type"] = "scatter";
-        value["groupnorm"] = "percent";
-        value["stackgroup"] = "one";
-        dd.push(value);
-    });
-    let layout = buildLayout(name, plotTitle);
-    Plotly.newPlot(name, dd, layout, makePlotConfig());
+    const traces = toTraces(data, { groupnorm: "percent", stackgroup: "one" });
+    Plotly.newPlot(name, traces, buildLayout(name, plotTitle), makePlotConfig());
 }
 function plotPercentGrowth(name, data, plotTitle) {
-    data = structuredClone(data);
-    let dd = [];
-    data.forEach((value, key) => {
-        value["type"] = "scatter";
-        dd.push(value);
-    });
-    let layout = buildLayout(name, plotTitle);
+    const layout = buildLayout(name, plotTitle);
     layout.yaxis.tickformat = '.2%';
-    Plotly.newPlot(name, dd, layout, makePlotConfig());
+    Plotly.newPlot(name, toTraces(data), layout, makePlotConfig());
 }
 function makePlotConfig() {
     return {
@@ -42,7 +29,7 @@ function makePlotConfig() {
     };
 }
 function buildLayout(divName, plotTitle) {
-    // Only add presidency overlays for plots that are not percent growth
+    // Only add presidency overlays for plots that are not percent generation
     const excludeOverlay = [plotPercentGenDiv];
     const red = 'rgba(255,0,0,0.08)';
     const blue = 'rgba(0,0,255,0.08)';
