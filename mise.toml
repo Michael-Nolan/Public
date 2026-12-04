@@ -4,6 +4,7 @@ go = "1.22.3"
 rust = "stable"
 java = "temurin-26.0.1"
 gleam = "1.16.0"
+gh = "latest"
 
 "npm:typescript" = "latest"
 
