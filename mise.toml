@@ -5,14 +5,11 @@ rust = "stable"
 java = "temurin-26.0.1"
 gleam = "1.16.0"
 gh = "latest"
-
 "npm:typescript" = "latest"
 
-# Experimenting with different AI tools.
+# AI tools.
 "npm:@openai/codex" = "latest"
-"npm:@google/gemini-cli" = "latest"
-"npm:opencode-ai" = "latest"
-"npm:@anthropic-ai/claude-code" = "latest"
+claude = "latest"
 
 
 [settings]

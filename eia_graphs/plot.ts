@@ -1,44 +1,55 @@
+// Plotly is loaded from the CDN in index.html. This minimal declaration covers
+// only what we use, so we don't need @types/plotly.js or a package manager.
+declare const Plotly: {
+  newPlot(divId: string, data: object[], layout: object, config: object): void;
+};
 
-function plotNetGen(name, data, plotTitle) {
-  data = structuredClone(data)
-  let dd = [];
-  data.forEach((value, key) => {
-    value["type"] = "scatter"
-    dd.push(value)
-  });
-
-  Plotly.newPlot(name, dd, buildLayout(name, plotTitle), makePlotConfig());
+interface Trace extends ProcessedResult {
+  type: "scatter";
+  groupnorm?: "percent";
+  stackgroup?: string;
 }
 
-function plotPercentGen(name, data, plotTitle) {
-  data = structuredClone(data)
-  let dd = [];
-  data.forEach((value, key) => {
-    value["type"] = "scatter"
-    value["groupnorm"] = "percent"
-    value["stackgroup"] = "one"
-    dd.push(value)
-  });
-
-  let layout = buildLayout(name, plotTitle)
-  Plotly.newPlot(name, dd, layout, makePlotConfig());
+interface Layout {
+  title: { text: string };
+  xaxis: {
+    title: { text: string };
+    fixedrange: boolean;
+    minallowed: string;
+  };
+  yaxis: {
+    title: { text: string | undefined };
+    fixedrange: boolean;
+    tickformat?: string;
+  };
+  paper_bgcolor: string;
+  shapes?: object[];
 }
 
-function plotPercentGrowth(name, data, plotTitle) {
-  data = structuredClone(data)
-  let dd = [];
-  data.forEach((value, key) => {
-    value["type"] = "scatter"
-    dd.push(value)
+function toTraces(data: Map<string, ProcessedResult>, extra: Partial<Trace> = {}): Trace[] {
+  const traces: Trace[] = [];
+  structuredClone(data).forEach((value) => {
+    traces.push({ ...value, type: "scatter", ...extra });
   });
+  return traces;
+}
 
-  let layout = buildLayout(name, plotTitle)
+function plotNetGen(name: string, data: Map<string, ProcessedResult>, plotTitle: string): void {
+  Plotly.newPlot(name, toTraces(data), buildLayout(name, plotTitle), makePlotConfig());
+}
+
+function plotPercentGen(name: string, data: Map<string, ProcessedResult>, plotTitle: string): void {
+  const traces = toTraces(data, { groupnorm: "percent", stackgroup: "one" });
+  Plotly.newPlot(name, traces, buildLayout(name, plotTitle), makePlotConfig());
+}
+
+function plotPercentGrowth(name: string, data: Map<string, ProcessedResult>, plotTitle: string): void {
+  const layout = buildLayout(name, plotTitle);
   layout.yaxis.tickformat = '.2%';
-
-  Plotly.newPlot(name, dd, layout, makePlotConfig());
+  Plotly.newPlot(name, toTraces(data), layout, makePlotConfig());
 }
 
-function makePlotConfig() {
+function makePlotConfig(): object {
   return {
     toImageButtonOptions: {
       format: 'svg', // one of png, svg, jpeg, webp
@@ -50,8 +61,8 @@ function makePlotConfig() {
 }
 
 
-function buildLayout(divName, plotTitle) {
-  // Only add presidency overlays for plots that are not percent growth
+function buildLayout(divName: string, plotTitle: string): Layout {
+  // Only add presidency overlays for plots that are not percent generation
   const excludeOverlay = [plotPercentGenDiv];
 
   const red = 'rgba(255,0,0,0.08)'
