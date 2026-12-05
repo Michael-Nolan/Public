@@ -6,22 +6,57 @@ const plotAbsoluteGrowthDiv = "plotAbsoluteGrowthDiv";
 const plotPercentGrowthAccelerationDiv = "plotPercentGrowthAccelerationDiv";
 const plotAbsoluteGrowthAccelerationDiv = "plotAbsoluteGrowthAccelerationDiv";
 const plotForecastDiv = "plotForecastDiv";
+// Y-axis titles for charts that aren't in the data set's own unit. Every other
+// chart uses dataset.unit (e.g. '1,000 mwh' or 'Quadrillion Btu').
 const yAxisMap = deepFreeze(new Map([
-    [plotNetGenDiv, '1,000 mwh'],
     [plotPercentGenDiv, 'Percent'],
     [plotPercentGrowthDiv, 'Percent'],
-    [plotAbsoluteGrowthDiv, '1,000 mwh'],
     [plotPercentGrowthAccelerationDiv, 'percentage point'],
-    [plotAbsoluteGrowthAccelerationDiv, '1,000 mwh'],
-    [plotForecastDiv, '1,000 mwh'],
 ]));
+// Electricity sources by EIA fueltypeid. Keyed by id rather than description
+// because several fuel types share a description (e.g. "biomass").
+// The order sets the chart order, and so each source's color: add new sources at the end.
 const nameMap = deepFreeze(new Map([
-    ['all coal products', 'Coal'],
-    ['wind', 'Wind'],
-    ['estimated total solar', 'Solar'],
-    ['nuclear', 'Nuclear'],
-    ['natural gas & other gases', 'Natural Gas'],
-    ['conventional hydroelectric', 'Hydroelectric']
+    ['COW', 'Coal'], // all coal products
+    ['HYC', 'Hydroelectric'], // conventional hydroelectric
+    ['NGO', 'Natural Gas'], // natural gas & other gases
+    ['NUC', 'Nuclear'],
+    ['WND', 'Wind'],
+    ['TSN', 'Solar'], // estimated total solar, including small-scale
+    ['GEO', 'Geothermal'],
+    ['BIO', 'Biomass'], // wood and wood waste, plus other biomass
+]));
+// Energy series (EIA Monthly Energy Review), by series id (MSN). The tables'
+// "Total ..." rows are left out because the charts stack the components.
+const energyProductionNames = deepFreeze(new Map([
+    ['SOTCBUS', 'Solar'],
+    ['WYTCBUS', 'Wind'],
+    ['NGPRBUS', 'Natural Gas'],
+    ['CLPRBUS', 'Coal'],
+    ['PAPRBUS', 'Crude Oil'],
+    ['NLPRBUS', 'Natural Gas Plant Liquids'],
+    ['HVTCBUS', 'Hydroelectric'],
+    ['NUETBUS', 'Nuclear'],
+    ['GETCBUS', 'Geothermal'],
+    ['BMPRBUS', 'Biomass'],
+]));
+const energyConsumptionNames = deepFreeze(new Map([
+    ['SOTCBUS', 'Solar'],
+    ['WYTCBUS', 'Wind'],
+    ['NNTCBUS', 'Natural Gas'],
+    ['CLTCBUS', 'Coal'],
+    ['PMTCBUS', 'Petroleum'],
+    ['HVTCBUS', 'Hydroelectric'],
+    ['NUETBUS', 'Nuclear'],
+    ['GETCBUS', 'Geothermal'],
+    ['BMTCBUS', 'Biomass'],
+]));
+// Solar and wind are 0, 1e-6 or "Not Available" in the energy tables until EIA
+// starts covering them in January 1989. Starting them there keeps that jump in
+// coverage from showing up as growth of thousands of percent.
+const energySeriesStart = deepFreeze(new Map([
+    ['SOTCBUS', '1989-01'],
+    ['WYTCBUS', '1989-01'],
 ]));
 const cat3MergeMap = deepFreeze(new Map([
     ['Coal', 'Fossil Fuels'],
@@ -29,7 +64,13 @@ const cat3MergeMap = deepFreeze(new Map([
     ['Solar', 'Renewables'],
     ['Nuclear', 'Nuclear'],
     ['Natural Gas', 'Fossil Fuels'],
-    ['Hydroelectric', 'Renewables']
+    ['Hydroelectric', 'Renewables'],
+    // Energy only
+    ['Crude Oil', 'Fossil Fuels'],
+    ['Natural Gas Plant Liquids', 'Fossil Fuels'],
+    ['Petroleum', 'Fossil Fuels'],
+    ['Geothermal', 'Renewables'],
+    ['Biomass', 'Renewables'],
 ]));
 const cat2MergeMap = deepFreeze(new Map([
     ['Coal', 'Fossil Fuels'],
@@ -37,20 +78,70 @@ const cat2MergeMap = deepFreeze(new Map([
     ['Solar', 'Carbon Free'],
     ['Nuclear', 'Carbon Free'],
     ['Natural Gas', 'Fossil Fuels'],
-    ['Hydroelectric', 'Carbon Free']
+    ['Hydroelectric', 'Carbon Free'],
+    // Energy only
+    ['Crude Oil', 'Fossil Fuels'],
+    ['Natural Gas Plant Liquids', 'Fossil Fuels'],
+    ['Petroleum', 'Fossil Fuels'],
+    ['Geothermal', 'Carbon Free'],
+    // EIA counts biomass as renewable, so it's grouped with the carbon-free sources,
+    // although burning it does emit CO2.
+    ['Biomass', 'Carbon Free'],
 ]));
-const allSourceData = deepFreeze(processRawData(rawData.response.data));
-const twoSourceData = deepFreeze(mergeCategories(allSourceData, cat2MergeMap));
-const threeSourceData = deepFreeze(mergeCategories(allSourceData, cat3MergeMap));
+function makeDataset(allSourceData, unit, totalTitle, shareTitle, tableSources) {
+    // YYYY-MM strings sort chronologically
+    const periods = [...allSourceData.values()].flatMap((series) => series.x).sort();
+    const firstPeriod = periods[0];
+    const latestPeriod = periods[periods.length - 1];
+    assertNotUndefined(firstPeriod);
+    assertNotUndefined(latestPeriod);
+    return deepFreeze({
+        allSourceData,
+        twoSourceData: mergeCategories(allSourceData, cat2MergeMap),
+        threeSourceData: mergeCategories(allSourceData, cat3MergeMap),
+        unit,
+        totalTitle,
+        shareTitle,
+        tableSources,
+        firstPeriod,
+        latestPeriod,
+    });
+}
+// Builds one series per source. A series starts at its first available month
+// (or its energySeriesStart, if later); download.py ensures there are no gaps after that.
+function processEnergyTable(table, names) {
+    const result = new Map();
+    names.forEach((name, msn) => {
+        const series = table.series[msn];
+        assertNotUndefined(series);
+        const minStart = energySeriesStart.get(msn) ?? "";
+        const start = table.periods.findIndex((period, i) => period >= minStart && series.values[i] !== null);
+        if (start === -1) {
+            throw new Error(`${table.table} ${msn}: no data`);
+        }
+        const y = series.values.slice(start).map((value) => {
+            if (value === null) {
+                throw new Error(`${table.table} ${msn}: missing value after the series started`);
+            }
+            return value;
+        });
+        result.set(name, { x: table.periods.slice(start), y, name });
+    });
+    return deepFreeze(result);
+}
+const electricityDataset = makeDataset(processRawData(rawData.response.data), '1,000 mwh', 'Net Generation', 'Percent Generation', ['Solar', 'Wind', 'Natural Gas', 'Coal', 'Hydroelectric', 'Nuclear', 'Geothermal', 'Biomass']);
+const energyProductionDataset = makeDataset(processEnergyTable(energyData.production, energyProductionNames), energyData.production.unit, 'Primary Energy Production', 'Share of Primary Energy Production', [...energyProductionNames.values()]);
+const energyConsumptionDataset = makeDataset(processEnergyTable(energyData.consumption, energyConsumptionNames), energyData.consumption.unit, 'Primary Energy Consumption', 'Share of Primary Energy Consumption', [...energyConsumptionNames.values()]);
 // Global State: defaults only, handleControlChange() sets these from the page on load.
 let lookbackWindow = 12; // Options are 1 or 12.
 let rollingWindow = 12; // Options are 1 or 12.
-let data = allSourceData;
+let dataset = electricityDataset;
+let data = dataset.allSourceData;
 let forcastLookbackWindow = 12;
 function groupByType(data) {
     const groupedData = new Map();
     data.forEach(item => {
-        const fuelType = nameMap.get(item.fuelTypeDescription);
+        const fuelType = nameMap.get(item.fueltypeid);
         assertNotUndefined(fuelType);
         if (!groupedData.has(fuelType)) {
             groupedData.set(fuelType, []);
@@ -91,9 +182,13 @@ function convertMapLayoutToArrayLayout(data) {
 }
 function processRawData(data) {
     const groupedData = groupByType(data);
-    // Transform and sort data for each fuel type
+    // One series per fuel type, in nameMap order
     const result = new Map();
-    groupedData.forEach((value, key) => {
+    nameMap.forEach((key) => {
+        const value = groupedData.get(key);
+        if (value === undefined) {
+            throw new Error(`No electricity data for ${key}: re-run download.py`);
+        }
         const dates = value.map(item => item.period);
         const values = value.map(item => parseFloat(item.generation));
         if (dates.length != values.length) {
@@ -140,19 +235,11 @@ function convertToRolling(data, windowSize) {
     data.forEach((value, key) => {
         const newX = [];
         const newY = [];
-        let sum = 0;
-        for (let i = 0; i < value.x.length; i++) {
-            const valueToAddToWindow = value.y[i];
-            assertNotUndefined(valueToAddToWindow);
-            sum += valueToAddToWindow;
-            if (i < windowSize - 1) {
-                continue;
-            }
-            if (i > windowSize - 1) {
-                const valueToFallOutOfWindow = value.y[i - windowSize];
-                assertNotUndefined(valueToFallOutOfWindow);
-                sum -= valueToFallOutOfWindow;
-            }
+        // Sum each window directly. A running sum (add the new month, subtract the one
+        // leaving) builds up rounding error, so a month that is really 0 comes out as
+        // something like -1e-19, and growth measured from it is off by many orders of magnitude.
+        for (let i = windowSize - 1; i < value.x.length; i++) {
+            const sum = value.y.slice(i - windowSize + 1, i + 1).reduce((a, b) => a + b, 0);
             newY.push(sum);
             let date = value.x[i];
             assertNotUndefined(date);
@@ -288,15 +375,15 @@ function plotAll() {
     const absoluteGrowthData = deepFreeze(calculateAbsoluteGrowth(rollingData, lookbackWindow));
     const percentAcceleration = deepFreeze(times100(calculateAbsoluteGrowth(calculatePercentGrowth(rollingData12, 12, 12), 12)));
     const absoluteAcceleration = deepFreeze(calculateAbsoluteGrowth(calculateAbsoluteGrowth(rollingData12, 12), 12));
-    plotNetGen(plotNetGenDiv, rollingData, "Net Generation by Source " + getRollingText());
-    plotPercentGen(plotPercentGenDiv, rollingData, "Percent Generation by Source " + getRollingText());
+    plotNetGen(plotNetGenDiv, rollingData, `${dataset.totalTitle} by Source ` + getRollingText());
+    plotPercentGen(plotPercentGenDiv, rollingData, `${dataset.shareTitle} by Source ` + getRollingText());
     // calculatePercentGrowth annualizes month-over-month changes of trailing 12 month data
     const percentGrowthTitle = (rollingWindow == 12 && lookbackWindow == 1) ? "Annualized Percent Growth " : "Percent Growth ";
     plotPercentGrowth(plotPercentGrowthDiv, percentGrowthData, percentGrowthTitle + getLookbackText());
     plotNetGen(plotAbsoluteGrowthDiv, absoluteGrowthData, "Absolute Value Growth " + getLookbackText());
     plotNetGen(plotPercentGrowthAccelerationDiv, percentAcceleration, "Acceleration of Percent Growth (change in 12m ttm growth)");
     plotNetGen(plotAbsoluteGrowthAccelerationDiv, absoluteAcceleration, "Acceleration of Absolute Growth (change in 12m ttm growth)");
-    plotNetGen(plotForecastDiv, extendDataByGrowth(rollingData12, 5, forcastLookbackWindow), "Five Year Forecast of Trailing 12 Month Net Generation: Projects the Growth Rate of " + getForecastText());
+    plotNetGen(plotForecastDiv, extendDataByGrowth(rollingData12, 5, forcastLookbackWindow), `Five Year Forecast of Trailing 12 Month ${dataset.totalTitle}: Projects the Growth Rate of ` + getForecastText());
     renderCAGRTable();
 }
 // Returns the selected radio button in the group with this name.
@@ -316,15 +403,28 @@ function parseMonths(value) {
 // selections on reload while the script's state starts again at its defaults,
 // so the page itself is the source of truth.
 function handleControlChange() {
+    const isEnergy = checkedInput("dataset").value === "energy";
+    if (!isEnergy) {
+        dataset = electricityDataset;
+    }
+    else if (checkedInput("energyTable").value === "consumption") {
+        dataset = energyConsumptionDataset;
+    }
+    else {
+        dataset = energyProductionDataset;
+    }
+    // The Production/Consumption choice and the energy note only apply to energy
+    assertNotNull(document.getElementById("energyTableOptions")).hidden = !isEnergy;
+    assertNotNull(document.getElementById("energyNote")).hidden = !isEnergy;
     switch (checkedInput("category").id) {
         case "category-option1":
-            data = allSourceData;
+            data = dataset.allSourceData;
             break;
         case "category-option2":
-            data = twoSourceData;
+            data = dataset.twoSourceData;
             break;
         case "category-option3":
-            data = threeSourceData;
+            data = dataset.threeSourceData;
             break;
         default:
             throw new Error("Unknown Group By option");
@@ -369,9 +469,6 @@ function getForecastText() {
     }
     throw new Error("getForecastText failed to match");
 }
-// Sources shown in the growth table, in row order. The table always shows the
-// individual sources, whichever Group By option is selected.
-const cagrTableSources = deepFreeze(['Solar', 'Wind', 'Natural Gas', 'Coal', 'Hydroelectric', 'Nuclear']);
 // Lookback months for each table column, in the same order as the header in index.html.
 const cagrTableLookbacks = deepFreeze([36, 24, 12, 1]);
 // Annualized growth over the last `lookback` months, formatted like "12.34%".
@@ -384,10 +481,12 @@ function formatCAGR(y, lookback) {
     const years = lookback / 12;
     return ((Math.pow(endVal / startVal, 1 / years) - 1) * 100).toFixed(2) + "%";
 }
+// The table shows the selected data set's individual sources (dataset.tableSources),
+// whichever Group By option is selected.
 function renderCAGRTable() {
-    const rolling12 = convertToRolling(allSourceData, 12);
+    const rolling12 = convertToRolling(dataset.allSourceData, 12);
     const tbody = assertNotNull(document.getElementById("cagrTableBody"));
-    const rows = cagrTableSources.map((source) => {
+    const rows = dataset.tableSources.map((source) => {
         const series = rolling12.get(source);
         assertNotUndefined(series);
         const row = document.createElement("tr");

@@ -5,7 +5,8 @@
     <script src="https://cdn.plot.ly/plotly-3.0.1.min.js" charset="utf-8"></script>
     <!-- Link the external JavaScript file containing data -->
     <script type="text/javascript" src="built/lib.js" defer></script>
-    <script type="text/javascript" src="built/data.js" defer></script>
+    <script type="text/javascript" src="built/electricity_data.js" defer></script>
+    <script type="text/javascript" src="built/energy_data.js" defer></script>
     <script type="text/javascript" src="built/process_data.js" defer></script>
     <script type="text/javascript" src="built/plot.js" defer></script>
     <script>
@@ -63,16 +64,59 @@
 
 <body>
     <div id="intro">
-        <h1>US Electricity Graphs</h1>
+        <h1>US Electricity and Energy Graphs</h1>
         <br>
         <p>
-            The US Energy Information Agency provides monthly data on US electricity generation.
+            The US Energy Information Agency provides monthly data on US electricity generation,
+            and on total US energy production and consumption.
             This site uses that data and provides some graphs to make it easier to visualize whats happening.
             If there are any other graphs you would like to see, open an issue at
             https://github.com/Michael-Nolan/Public
         </p>
 
     </div>
+    <div class="radio-container">
+        <h3>Select a Data Set:</h3>
+
+        <div class="option">
+            <input type="radio" id="dataset-electricity" name="dataset" value="electricity"
+                onchange="handleControlChange()" checked>
+            <label for="dataset-electricity">Electricity (net generation)</label>
+        </div>
+
+        <div class="option">
+            <input type="radio" id="dataset-energy" name="dataset" value="energy"
+                onchange="handleControlChange()">
+            <label for="dataset-energy">Energy (primary energy)</label>
+        </div>
+
+        <div id="energyTableOptions" class="radio-options" hidden>
+            <div class="option radio-container">
+                <input type="radio" id="energy-production" name="energyTable" value="production"
+                    onchange="handleControlChange()" checked>
+                <label for="energy-production">Production (EIA Table 1.2)</label>
+            </div>
+            <div class="option radio-container">
+                <input type="radio" id="energy-consumption" name="energyTable" value="consumption"
+                    onchange="handleControlChange()">
+                <label for="energy-consumption">Consumption (EIA Table 1.3)</label>
+            </div>
+        </div>
+    </div>
+
+    <div id="energyNote" class="radio-container" hidden>
+        <p>
+            <strong>Energy is not electricity.</strong>
+            These charts show <em>primary energy</em>: the energy in each source before it is converted,
+            from the EIA <a href="https://www.eia.gov/totalenergy/data/browser/">Monthly Energy Review</a>.
+            Consumption includes the fuels burned to make electricity, as well as fuel for transport, heating and industry.
+            Fossil fuels and nuclear power are counted by the heat they release, much of which is lost when it is
+            turned into electricity or motion. Wind, solar and hydro power are counted by the electricity they generate.
+            So fossil fuels' and nuclear's shares of primary energy are larger than their shares of the useful
+            energy that is delivered.
+        </p>
+    </div>
+
     <div class="radio-options">
         <div class="radio-container">
             <h3>Select a Group By option:</h3>
@@ -131,10 +175,10 @@
     <div>
         <strong>Jump to:</strong>
         <ul>
-            <li><a href="#plotNetGenDiv">Net Generation</a></li>
-            <li><a href="#plotPercentGenDiv">Percent Generation</a></li>
-            <li><a href="#plotPercentGrowthDiv">Percent Generation Growth</a></li>
-            <li><a href="#plotAbsoluteGrowthDiv">Absolute Generation Growth</a></li>
+            <li><a href="#plotNetGenDiv">Total by Source</a></li>
+            <li><a href="#plotPercentGenDiv">Share by Source</a></li>
+            <li><a href="#plotPercentGrowthDiv">Percent Growth</a></li>
+            <li><a href="#plotAbsoluteGrowthDiv">Absolute Growth</a></li>
             <li><a href="#accelerationCharts">Percent Growth Acceleration</a></li>
             <li><a href="#accelerationCharts">Absolute Growth Acceleration</a></li>
             <li><a href="#plotForecastOuterDiv"> Five Year Forecast</a></li>
@@ -144,7 +188,7 @@
 
     <details open>
         <summary>
-            <p>Net and Percent Generation Charts</p>
+            <p>Total and Share by Source Charts</p>
         </summary>
         <div id="plotNetGenDiv" style="display: flex; justify-content: center;"></div>
         <div id="plotPercentGenDiv" style="display: flex; justify-content: center;"></div>
