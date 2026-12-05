@@ -10,7 +10,7 @@
     <script type="text/javascript" src="built/plot.js" defer></script>
     <script>
         document.addEventListener("DOMContentLoaded", function () {
-            plotAll();
+            handleControlChange();
         });
     </script>
 
@@ -79,35 +79,35 @@
 
             <div class="option">
                 <input type="radio" id="category-option1" name="category" value="All Sources"
-                    onchange="handleSelection(this)" checked>
+                    onchange="handleControlChange()" checked>
                 <label for="category-option1">All Sources</label>
             </div>
 
             <div class="option">
                 <input type="radio" id="category-option2" name="category" value="Fossil Fuel & Carbon Free"
-                    onchange="handleSelection(this)">
+                    onchange="handleControlChange()">
                 <label for="category-option2">Fossil Fuel & Carbon Free</label>
             </div>
 
             <div class="option">
                 <input type="radio" id="category-option3" name="category" value="Fossil Fuel, Nuclear, Renewables"
-                    onchange="handleSelection(this)">
+                    onchange="handleControlChange()">
                 <label for="category-option3">Fossil Fuel, Nuclear, Renewables</label>
             </div>
         </div>
         <div class="radio-container2">
             <h3>Select a Lookback option:</h3>
-            <p>Lookback only effects Growth Charts</p>
+            <p>Lookback only affects Growth Charts</p>
 
             <div class="option">
                 <input type="radio" id="lookback-option1" name="lookback" value="1 Month Lookback"
-                    onchange="handleLookbackSelection(this)">
+                    onchange="handleControlChange()">
                 <label for="lookback-option1">1 Month Lookback</label>
             </div>
 
             <div class="option">
                 <input type="radio" id="lookback-option2" name="lookback" value="12 Month Lookback"
-                    onchange="handleLookbackSelection(this)" checked>
+                    onchange="handleControlChange()" checked>
                 <label for="lookback-option2">12 Month Lookback</label>
             </div>
         </div>
@@ -116,13 +116,13 @@
 
             <div class="option">
                 <input type="radio" id="rolling-option1" name="rolling" value="1 Month rolling"
-                    onchange="handleRollingSelection(this)">
+                    onchange="handleControlChange()">
                 <label for="rolling-option1">1 Month rolling</label>
             </div>
 
             <div class="option">
                 <input type="radio" id="rolling-option2" name="rolling" value="12 Month rolling"
-                    onchange="handleRollingSelection(this)" checked>
+                    onchange="handleControlChange()" checked>
                 <label for="rolling-option2">12 Month rolling</label>
             </div>
         </div>
@@ -178,14 +178,14 @@
                     <thead>
                         <tr>
                             <th>Source</th>
-                            <th><input type="radio" name="column" value="growth-36" onclick="handleColumnSelect(36)">
+                            <th><input type="radio" name="column" value="36" onchange="handleControlChange()">
                                 Annualized Growth (36-mo)</th>
-                            <th><input type="radio" name="column" value="growth-24" onclick="handleColumnSelect(24)">
+                            <th><input type="radio" name="column" value="24" onchange="handleControlChange()">
                                 Annualized Growth (24-mo)</th>
-                            <th><input type="radio" name="column" value="growth-12" onclick="handleColumnSelect(12)"
+                            <th><input type="radio" name="column" value="12" onchange="handleControlChange()"
                                     checked>
                                 Annualized Growth (12-mo)</th>
-                            <th><input type="radio" name="column" value="growth-1" onclick="handleColumnSelect(1)">
+                            <th><input type="radio" name="column" value="1" onchange="handleControlChange()">
                                 Annualized Growth (1-mo)</th>
                         </tr>
                     </thead>

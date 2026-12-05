@@ -42,7 +42,7 @@ const cat2MergeMap = deepFreeze(new Map([
 const allSourceData = deepFreeze(processRawData(rawData.response.data));
 const twoSourceData = deepFreeze(mergeCategories(allSourceData, cat2MergeMap));
 const threeSourceData = deepFreeze(mergeCategories(allSourceData, cat3MergeMap));
-// Global State
+// Global State: defaults only, handleControlChange() sets these from the page on load.
 let lookbackWindow = 12; // Options are 1 or 12.
 let rollingWindow = 12; // Options are 1 or 12.
 let data = allSourceData;
@@ -198,9 +198,9 @@ function calculatePercentGrowth(data, lookback, windowSize) {
     return deepFreeze(result);
 }
 function times100(data) {
-    const result = structuredClone(data);
-    result.forEach((value) => {
-        value.y.map((v, i) => { value.y[i] = v * 100; });
+    const result = new Map();
+    data.forEach((value, key) => {
+        result.set(key, { ...value, y: value.y.map((v) => v * 100) });
     });
     return deepFreeze(result);
 }
@@ -281,10 +281,6 @@ function assertNotNull(value) {
     }
     return value;
 }
-function handleColumnSelect(x) {
-    forcastLookbackWindow = x;
-    plotAll();
-}
 function plotAll() {
     const rollingData = deepFreeze(convertToRolling(data, rollingWindow));
     const rollingData12 = deepFreeze(convertToRolling(data, 12));
@@ -294,15 +290,33 @@ function plotAll() {
     const absoluteAcceleration = deepFreeze(calculateAbsoluteGrowth(calculateAbsoluteGrowth(rollingData12, 12), 12));
     plotNetGen(plotNetGenDiv, rollingData, "Net Generation by Source " + getRollingText());
     plotPercentGen(plotPercentGenDiv, rollingData, "Percent Generation by Source " + getRollingText());
-    plotPercentGrowth(plotPercentGrowthDiv, percentGrowthData, "Percent Growth " + getLookbackText());
+    // calculatePercentGrowth annualizes month-over-month changes of trailing 12 month data
+    const percentGrowthTitle = (rollingWindow == 12 && lookbackWindow == 1) ? "Annualized Percent Growth " : "Percent Growth ";
+    plotPercentGrowth(plotPercentGrowthDiv, percentGrowthData, percentGrowthTitle + getLookbackText());
     plotNetGen(plotAbsoluteGrowthDiv, absoluteGrowthData, "Absolute Value Growth " + getLookbackText());
     plotNetGen(plotPercentGrowthAccelerationDiv, percentAcceleration, "Acceleration of Percent Growth (change in 12m ttm growth)");
     plotNetGen(plotAbsoluteGrowthAccelerationDiv, absoluteAcceleration, "Acceleration of Absolute Growth (change in 12m ttm growth)");
-    plotNetGen(plotForecastDiv, extendDataByGrowth(rollingData12, 5, forcastLookbackWindow), "Five Year Forecasted Net Generation by Source: Based on " + getForecastText());
+    plotNetGen(plotForecastDiv, extendDataByGrowth(rollingData12, 5, forcastLookbackWindow), "Five Year Forecast of Trailing 12 Month Net Generation: Projects the Growth Rate of " + getForecastText());
     renderCAGRTable();
 }
-function handleSelection(radioButton) {
-    switch (radioButton.id) {
+// Returns the selected radio button in the group with this name.
+function checkedInput(name) {
+    return assertNotNull(document.querySelector(`input[name="${name}"]:checked`));
+}
+// Parses the leading number of a control value, e.g. "12 Month Lookback" -> 12.
+function parseMonths(value) {
+    const parsed = parseInt(value, 10);
+    if (isNaN(parsed)) {
+        throw new Error(`Expected a number of months, got "${value}"`);
+    }
+    return parsed;
+}
+// Reads every control on the page into the global state, then redraws.
+// It runs on page load as well as on every change: browsers may restore radio
+// selections on reload while the script's state starts again at its defaults,
+// so the page itself is the source of truth.
+function handleControlChange() {
+    switch (checkedInput("category").id) {
         case "category-option1":
             data = allSourceData;
             break;
@@ -312,29 +326,12 @@ function handleSelection(radioButton) {
         case "category-option3":
             data = threeSourceData;
             break;
+        default:
+            throw new Error("Unknown Group By option");
     }
-    plotAll();
-}
-function handleLookbackSelection(radioButton) {
-    // parse numeric lookback (e.g. "12 Month Lookback" -> 12)
-    const parsed = parseInt(radioButton.value, 10);
-    if (!isNaN(parsed)) {
-        lookbackWindow = parsed;
-    }
-    else {
-        lookbackWindow = 12; // default
-    }
-    plotAll();
-}
-function handleRollingSelection(radioButton) {
-    // parse numeric lookback (e.g. "12 Month Lookback" -> 12)
-    const parsed = parseInt(radioButton.value, 10);
-    if (!isNaN(parsed)) {
-        rollingWindow = parsed;
-    }
-    else {
-        rollingWindow = 12; // default
-    }
+    lookbackWindow = parseMonths(checkedInput("lookback").value);
+    rollingWindow = parseMonths(checkedInput("rolling").value);
+    forcastLookbackWindow = parseMonths(checkedInput("column").value);
     plotAll();
 }
 function getRollingText() {
@@ -346,33 +343,29 @@ function getRollingText() {
     }
     throw new Error("getRollingText failed to match");
 }
+// Describes what the growth charts compare: which data (single month or trailing
+// 12 months) and how far back it is compared against.
 function getLookbackText() {
     if (rollingWindow == 1 && lookbackWindow == 1) {
-        return "(Month-over-Month Growth)";
+        return "(Month-over-Month)";
     }
     if (rollingWindow == 1 && lookbackWindow == 12) {
-        return "(Year-over-Year Monthly Growth)";
+        return "(Same Month, Year-over-Year)";
     }
     if (rollingWindow == 12 && lookbackWindow == 1) {
-        return "(Monthly Change in Trailing 12 Month)";
+        return "(Trailing 12 Months, Month-over-Month)";
     }
     if (rollingWindow == 12 && lookbackWindow == 12) {
-        return "(Year-over-Year Change in Trailing 12 Month Growth)";
+        return "(Trailing 12 Months, Year-over-Year)";
     }
     throw new Error("getLookbackText failed to match");
 }
 function getForecastText() {
     if (forcastLookbackWindow == 1) {
-        return "(Monthly Change in Trailing 12 Month)";
+        return "the Last Month";
     }
-    if (forcastLookbackWindow == 12) {
-        return "(Year-over-Year Change in Trailing 12 Month Growth)";
-    }
-    if (forcastLookbackWindow == 24) {
-        return "(Two Year Change in Trailing 12 Month Growth)";
-    }
-    if (forcastLookbackWindow == 36) {
-        return "(Three Year Change in Trailing 12 Month Growth)";
+    if ([12, 24, 36].includes(forcastLookbackWindow)) {
+        return `the Last ${forcastLookbackWindow} Months`;
     }
     throw new Error("getForecastText failed to match");
 }
