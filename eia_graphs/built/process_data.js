@@ -110,26 +110,30 @@ function processRawData(data) {
 // Takes in a map with keys, and a mergeMap that maps from oldKey to newKey. 
 // Converts the data to use the new key.
 // If more than one oldKey maps to a newKey, then merge the data for the same month.
+// The merged series covers every month any source has; a source with no data for
+// a month (e.g. Solar before 2014) counts as 0, so input order doesn't matter.
 function mergeCategories(data, mergeMap) {
     const maps = new Map();
     data.forEach((value, key) => {
-        const dateToValueMap = convertProcessedResultToMap(value);
         const newKey = mergeMap.get(key);
         assertNotUndefined(newKey);
-        if (maps.has(newKey)) {
-            dateToValueMap.forEach((value, key) => {
-                const newDateToValueMap = maps.get(newKey);
-                assertNotUndefined(newDateToValueMap);
-                const oldValue = newDateToValueMap.get(key);
-                assertNotUndefined(oldValue);
-                newDateToValueMap.set(key, oldValue + value);
-            });
+        let merged = maps.get(newKey);
+        if (merged === undefined) {
+            merged = new Map();
+            maps.set(newKey, merged);
         }
-        else {
-            maps.set(newKey, dateToValueMap);
-        }
+        const target = merged;
+        convertProcessedResultToMap(value).forEach((generation, date) => {
+            target.set(date, (target.get(date) ?? 0) + generation);
+        });
     });
-    return convertMapLayoutToArrayLayout(maps);
+    // Months can arrive out of order when sources start at different dates,
+    // so sort each merged series chronologically (YYYY-MM sorts as a string).
+    const sorted = new Map();
+    maps.forEach((dateToValue, key) => {
+        sorted.set(key, new Map([...dateToValue].sort(([a], [b]) => a.localeCompare(b))));
+    });
+    return convertMapLayoutToArrayLayout(sorted);
 }
 function convertToRolling(data, windowSize) {
     const result = new Map();
