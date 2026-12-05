@@ -1,7 +1,8 @@
 {
     "files": [
         "lib.ts",
-        "data.ts",
+        "electricity_data.ts",
+        "energy_data.ts",
         "process_data.ts",
         "plot.ts"
     ],

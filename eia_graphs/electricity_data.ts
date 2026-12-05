@@ -28,7 +28,7 @@ interface RawDataStructure {
 const rawData: RawDataStructure = deepFreeze(
 {
     "response": {
-        "total": "1698",
+        "total": "2316",
         "dateFormat": "YYYY-MM",
         "frequency": "monthly",
         "data": [
@@ -38,9 +38,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4399.85915",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2001-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "177287.111",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2001-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1229.325",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -93,9 +115,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3793.48155",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2001-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "149735.484",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2001-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1073.044",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -148,9 +192,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4041.58028",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2001-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "155269.011",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2001-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1190.023",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -203,9 +269,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4008.24619",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2001-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "140670.654",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2001-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1094.991",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -258,9 +346,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3950.67393",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2001-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "151592.914",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2001-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1071.38",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -313,9 +423,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4115.79797",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2001-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "162615.804",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2001-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1087.828",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -368,9 +500,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4338.96222",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2001-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "179060.41",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2001-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1178.533",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -423,9 +577,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4463.51124",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2001-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "183116.073",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2001-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1167.238",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -478,9 +654,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4075.63147",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2001-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "154158.317",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2001-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1139.01",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -533,9 +731,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4261.10365",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2001-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "148930.816",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2001-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1161.727",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -588,9 +808,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4070.9283",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2001-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "144116.998",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2001-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1157.17",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -643,9 +885,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4228.28102",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2001-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "157402.35",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2001-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1190.232",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -698,9 +962,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4488.79697",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2002-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "164358.018",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2002-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1287.483",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -753,9 +1039,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3930.08226",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2002-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "143048.822",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2002-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1132.195",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -808,9 +1116,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4212.56431",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2002-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "151485.651",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2002-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1244.968",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -863,9 +1193,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4357.94746",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2002-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "142304.595",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2002-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1114.735",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -918,9 +1270,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4408.37183",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2002-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "151406.401",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2002-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1215.874",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -973,9 +1347,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4693.08905",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2002-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "164667.695",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2002-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1150.799",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -1028,9 +1424,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4818.20094",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2002-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "183194.702",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2002-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1262.246",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -1083,9 +1501,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4765.33068",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2002-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "179955.447",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2002-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1227.097",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -1138,9 +1578,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4598.40016",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2002-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "165366.309",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2002-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1195.081",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -1193,9 +1655,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4558.80984",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2002-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "159099.294",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2002-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1235.076",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -1248,9 +1732,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4376.16259",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2002-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "156053.655",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2002-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1189.364",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -1303,9 +1809,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4500.99833",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2002-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "172189.765",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2002-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1236.391",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -1358,9 +1886,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4597.27824",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2003-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "181313.153",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2003-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1257.64",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -1413,9 +1963,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4068.096",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2003-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "156982.481",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2003-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1130.352",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -1468,9 +2040,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4419.67104",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2003-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "155001.775",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2003-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1212.859",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -1523,9 +2117,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4354.20332",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2003-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "141959.981",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2003-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1166.455",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -1578,9 +2194,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4229.6085",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2003-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "150262.977",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2003-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1168.695",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -1633,9 +2271,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4317.51494",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2003-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "162284.63",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2003-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1222.791",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -1688,9 +2348,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4765.31141",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2003-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "181852.318",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2003-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1227.969",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -1743,9 +2425,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4693.18061",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2003-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "185331.823",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2003-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1219.447",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -1798,9 +2502,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4382.54547",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2003-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "164910.002",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2003-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1203.498",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -1853,9 +2579,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4419.6395",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2003-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "159322.942",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2003-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1195.451",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -1908,9 +2656,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4403.93331",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2003-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "158223.194",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2003-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1151.237",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -1963,9 +2733,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4690.10501",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2003-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "176291.473",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2003-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1267.837",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -2018,9 +2810,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4580.85785",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2004-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "180657.42054",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2004-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1294.77675",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -2073,9 +2887,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4242.66708",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2004-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "161503.09216",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2004-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1214.12345",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -2128,9 +2964,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4415.43476",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2004-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "154288.41916",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2004-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1241.00414",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -2183,9 +3041,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4382.14268",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2004-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "141470.95622",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2004-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1161.38416",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -2238,9 +3118,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4348.38313",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2004-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "157016.37723",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2004-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1207.53632",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -2293,9 +3195,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4388.35316",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2004-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "167641.90627",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2004-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1224.70242",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -2348,9 +3272,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4743.05442",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2004-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "181491.82062",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2004-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1277.53072",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -2403,9 +3349,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4645.90899",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2004-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "178181.34259",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2004-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1257.16271",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -2458,9 +3426,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4357.93361",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2004-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "164252.92334",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2004-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1188.38333",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -2513,9 +3503,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4512.01023",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2004-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "157605.0954",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2004-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1276.3491",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -2568,9 +3580,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4332.14219",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2004-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "157435.99421",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2004-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1212.01288",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -2623,9 +3657,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4588.56499",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2004-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "176755.20145",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2004-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1256.00857",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -2678,9 +3734,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4611.42317",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2005-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "177013.90662",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2005-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1252.14421",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -2733,9 +3811,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4178.70245",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2005-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "155818.01413",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2005-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1063.01417",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -2788,9 +3888,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4565.64594",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2005-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "163612.7005",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2005-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1204.25234",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -2843,9 +3965,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4258.08834",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2005-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "143083.23903",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2005-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1187.13448",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -2898,9 +4042,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4451.84893",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2005-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "153957.96154",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2005-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1264.30849",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -2953,9 +4119,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4502.63919",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2005-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "174866.99726",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2005-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1248.05606",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -3008,9 +4196,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4798.6719",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2005-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "186090.75719",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2005-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1272.69735",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -3063,9 +4273,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4768.43982",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2005-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "187573.75443",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2005-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1253.78501",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -3118,9 +4350,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4541.79003",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2005-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "171656.21549",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2005-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1222.65936",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -3173,9 +4427,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4450.98592",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2005-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "162436.79301",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2005-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1247.2035",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -3228,9 +4504,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4480.05995",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2005-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "158797.52701",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2005-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1219.61037",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -3283,9 +4581,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4668.51401",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2005-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "177965.17958",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2005-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1256.87987",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -3338,9 +4658,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4809.8474",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2006-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "169236.08057",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2006-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1229.56684",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -3393,9 +4735,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4321.71",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2006-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "158616.18891",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2006-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1110.81709",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -3448,9 +4812,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4545.72836",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2006-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "161325.11525",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2006-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1261.29007",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -3503,9 +4889,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4207.01943",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2006-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "141426.23364",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2006-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1129.0892",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -3558,9 +4966,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4410.65037",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2006-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "157009.75508",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2006-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1095.60204",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -3613,9 +5043,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4461.80887",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2006-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "169693.4782",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2006-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1199.17681",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -3668,9 +5120,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4843.37433",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2006-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "187820.87151",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2006-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1261.35243",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -3723,9 +5197,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4866.8014",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2006-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "189454.92967",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2006-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1288.95901",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -3778,9 +5274,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4567.80154",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2006-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "161590.35416",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2006-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1219.45836",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -3833,9 +5351,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4545.05352",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2006-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "161389.65914",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2006-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1275.22675",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -3888,9 +5428,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4540.75278",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2006-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "159439.51728",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2006-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1207.43844",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -3943,9 +5505,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4740.07264",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2006-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "173508.95112",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2006-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1290.05196",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -3998,9 +5582,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4906.81987",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2007-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "175739.4377",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2007-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1295.61731",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -4053,9 +5659,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4215.34033",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2007-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "163602.81256",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2007-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1122.48999",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -4108,9 +5736,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4478.76549",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2007-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "159811.07388",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2007-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1204.12967",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -4163,9 +5813,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4308.85969",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2007-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "146249.54121",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2007-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1157.97515",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -4218,9 +5890,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4429.74687",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2007-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "157513.28116",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2007-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1154.70788",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -4273,9 +5967,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4605.87644",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2007-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "173512.88404",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2007-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1238.17806",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -4328,9 +6044,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4876.69166",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2007-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "185053.78761",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2007-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1250.38243",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -4383,9 +6121,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4865.57397",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2007-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "190134.81633",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2007-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1254.57757",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -4438,9 +6198,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4689.9664",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2007-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "169391.27283",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2007-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1217.72635",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -4493,9 +6275,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4671.2486",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2007-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "162234.35613",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2007-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1264.54625",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -4548,9 +6352,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4698.44883",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2007-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "159382.45455",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2007-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1210.97304",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -4603,9 +6429,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4791.23987",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2007-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "173829.86553",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2007-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1265.90932",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -4658,9 +6506,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4744.44648",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2008-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "182875.5043",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2008-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1208.83801",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -4713,9 +6583,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4374.48685",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2008-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "166666.35479",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2008-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1086.68291",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -4768,9 +6660,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4595.668",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2008-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "160743.24304",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2008-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1250.80095",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -4823,9 +6737,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4433.45656",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2008-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "146983.02391",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2008-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1218.1213",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -4878,9 +6814,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4401.88608",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2008-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "154915.90135",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2008-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1258.91536",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -4933,9 +6891,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4615.99477",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2008-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "171043.27903",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2008-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1260.30195",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -4988,9 +6968,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4935.17737",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2008-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "186733.45633",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2008-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1278.75428",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -5043,9 +7045,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4871.94514",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2008-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "180576.49295",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2008-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1272.71475",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -5098,9 +7122,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4485.8149",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2008-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "161356.34732",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2008-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1233.68699",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -5153,9 +7199,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4553.56921",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2008-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "151840.71519",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2008-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1276.85526",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -5208,9 +7276,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4526.68843",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2008-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "154281.19798",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2008-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1233.29176",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -5263,9 +7353,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4494.47787",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2008-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "167785.73046",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2008-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1261.01304",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -5318,9 +7430,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4492.54031",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2009-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "171925.15034",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2009-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1288.80999",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -5373,9 +7507,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4180.28042",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2009-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "140915.78476",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2009-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1167.77893",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -5428,9 +7584,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4472.02643",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2009-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "135530.3278",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2009-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1300.33544",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -5483,9 +7661,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4206.70716",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2009-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "125934.97312",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2009-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1222.10396",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -5538,9 +7738,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4256.89578",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2009-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "131673.05752",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2009-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1235.18623",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -5593,9 +7815,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4555.84905",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2009-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "148086.77111",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2009-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1208.79898",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -5648,9 +7892,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4855.60072",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2009-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "158233.86912",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2009-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1255.39976",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -5703,9 +7969,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4958.9154",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2009-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "163260.48308",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2009-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1251.21853",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -5758,9 +8046,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4561.92992",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2009-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "137144.64798",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2009-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1216.78258",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -5813,9 +8123,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4565.27183",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2009-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "139955.57738",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2009-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1221.07897",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -5868,9 +8200,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4621.22341",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2009-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "136809.57521",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2009-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1273.26451",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -5923,9 +8277,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4765.49378",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2009-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "166434.03556",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2009-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1367.90014",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -5978,9 +8354,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4628.92601",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2010-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "173320.16091",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2010-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1311.83993",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -6033,9 +8431,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4276.8052",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2010-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "153044.15909",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2010-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1159.03753",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -6088,9 +8508,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4681.94744",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2010-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "144405.63319",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2010-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1306.59619",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -6143,9 +8585,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4490.24238",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2010-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "126951.88534",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2010-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1240.25113",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -6198,9 +8662,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4469.57738",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2010-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "143272.49362",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2010-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1310.54838",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -6253,9 +8739,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4720.47045",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2010-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "165491.48889",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2010-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1263.67554",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -6308,9 +8816,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4948.24761",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2010-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "179600.4991",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2010-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1273.61621",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -6363,9 +8893,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4960.91685",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2010-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "177745.32008",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2010-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1296.91198",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -6418,9 +8970,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4731.7579",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2010-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "148745.67169",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2010-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1252.56923",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -6473,9 +9047,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4549.83355",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2010-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "132269.83506",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2010-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1221.9998",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -6528,9 +9124,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4705.54273",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2010-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "135185.04538",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2010-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1252.33032",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -6583,9 +9201,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4925.09884",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2010-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "167258.08616",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2010-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1329.8369",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -6638,9 +9278,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4804.76459",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2011-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "170802.67931",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2011-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1346.94451",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -6693,9 +9355,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4363.70053",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2011-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "138311.15723",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2011-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1215.00579",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -6748,9 +9432,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4645.58193",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2011-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "134845.23138",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2011-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1337.48421",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -6803,9 +9509,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4300.50493",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2011-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "124488.2575",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2011-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1239.06347",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -6858,9 +9586,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4357.52124",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2011-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "137101.56497",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2011-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1317.54765",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -6913,9 +9663,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4861.71878",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2011-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "158055.21258",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2011-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1214.56234",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -6968,9 +9740,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5051.67483",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2011-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "176585.81965",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2011-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1269.03963",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -7023,9 +9817,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5076.14908",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2011-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "171280.53388",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2011-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1274.63164",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -7078,9 +9894,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4767.55154",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2011-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "140941.1491",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2011-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1225.54721",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -7133,9 +9971,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4584.88081",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2011-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "126626.97282",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2011-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1280.62826",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -7188,9 +10048,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4772.2899",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2011-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "121462.71077",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2011-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1271.21847",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -7243,9 +10125,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5084.4918",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2011-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "132928.71614",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2011-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1324.39482",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -7298,9 +10202,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4914.83121",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2012-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "129090.98981",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2012-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1263.25221",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -7353,9 +10279,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4615.43069",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2012-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "113872.04689",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2012-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1193.3295",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -7408,9 +10356,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4657.45135",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2012-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "105525.54678",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2012-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1285.14948",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -7463,9 +10433,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4287.14083",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2012-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "96285.44067",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2012-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1248.29925",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -7518,9 +10510,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4590.99863",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2012-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "115982.64658",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2012-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1303.9955",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -7573,9 +10587,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4692.71841",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2012-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "131261.03605",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2012-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1277.48031",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -7628,9 +10664,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5073.07175",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2012-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "160450.26253",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2012-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1320.64784",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -7683,9 +10741,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5095.82593",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2012-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "152181.05516",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2012-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1303.83863",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -7738,9 +10818,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4853.55514",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2012-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "125588.60805",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2012-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1299.9828",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -7793,9 +10895,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4828.69928",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2012-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "120999.33876",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2012-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1329.1492",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -7848,9 +10972,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4874.30736",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2012-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "128727.0657",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2012-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1347.05171",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -7903,9 +11049,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5138.13515",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2012-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "134078.90757",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2012-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1390.24919",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -7958,9 +11126,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5088.02201",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2013-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "138104.82108",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2013-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1381.88028",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -8013,9 +11203,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4585.91838",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2013-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "123546.80484",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2013-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1236.23527",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -8068,9 +11280,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5056.91953",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2013-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "130633.56036",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2013-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1378.21628",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -8123,9 +11357,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4543.67663",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2013-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "111834.68254",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2013-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1274.15826",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -8178,9 +11434,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4955.13728",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2013-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "119512.5",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2013-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1307.7114",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -8233,9 +11511,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5057.18859",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2013-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "138283.21603",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2013-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1278.25447",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -8288,9 +11588,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5333.46338",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2013-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "152866.8527",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2013-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1336.88222",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -8343,9 +11665,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5481.49394",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2013-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "149426.0529",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2013-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1322.43644",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -8398,9 +11742,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5069.15671",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2013-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "133110.43729",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2013-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1299.29966",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -8453,9 +11819,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5071.49198",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2013-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "120996.39294",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2013-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1363.49926",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -8508,9 +11896,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5172.37492",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2013-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "120939.72975",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2013-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1230.48105",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -8563,9 +11973,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5443.18314",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2013-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "141859.66537",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2013-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1365.61949",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -8618,9 +12050,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5475.87154",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2014-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "157097.36861",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2014-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1355.01553",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -8684,9 +12138,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4951.04121",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2014-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "143294.48747",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2014-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1206.12975",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -8750,9 +12226,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5460.03626",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2014-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "136442.60132",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2014-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1337.66565",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -8816,9 +12314,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5039.62463",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2014-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "109280.59165",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2014-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1313.53464",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -8882,9 +12402,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5138.92347",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2014-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "118785.80061",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2014-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1332.36081",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -8948,9 +12490,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5448.61125",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2014-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "137576.92149",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2014-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1293.37505",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9014,9 +12578,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5749.52146",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2014-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "149627.05758",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2014-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1319.57192",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9080,9 +12666,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5641.59722",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2014-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "148451.62333",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2014-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1329.20881",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9146,9 +12754,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5233.80905",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2014-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "126110.38461",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2014-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1307.51933",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9212,9 +12842,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5148.50536",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2014-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "111295.95754",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2014-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1345.09102",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9278,9 +12930,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5198.43712",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2014-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "119127.43937",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2014-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1362.46919",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9344,9 +13018,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5503.46544",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2014-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "124620.11616",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2014-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1374.99931",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9410,9 +13106,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5441.6381",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2015-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "132450.52066",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2015-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1361.91486",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9476,9 +13194,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4896.11784",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2015-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "126976.83198",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2015-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1260.09914",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9542,9 +13282,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5169.12748",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2015-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "108487.53856",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2015-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1393.99435",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9608,9 +13370,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4975.66122",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2015-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "88989.1425",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2015-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1272.42782",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9674,9 +13458,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5136.56389",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2015-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "104584.52668",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2015-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1390.15094",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9740,9 +13546,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5280.18087",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2015-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "125673.11366",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2015-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1301.60767",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9806,9 +13634,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5795.25661",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2015-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "139099.86855",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2015-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1356.72712",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9872,9 +13722,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5709.66875",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2015-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "134670.3089",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2015-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1344.14271",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -9938,9 +13810,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5255.82833",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2015-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "117985.6322",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2015-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1202.86145",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10004,9 +13898,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5095.37129",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2015-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "96758.50415",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2015-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1323.03223",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10070,9 +13986,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5319.81655",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2015-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "87227.13603",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2015-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1333.62825",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10136,9 +14074,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5556.64648",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2015-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "89495.07284",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2015-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1376.98847",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10202,9 +14162,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5394.8135",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2016-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "113459.37975",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2016-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1332.00609",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10268,9 +14250,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5114.69318",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2016-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "92704.80797",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2016-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1243.38381",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10334,9 +14338,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5212.05091",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2016-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "72172.52681",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2016-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1315.15866",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10400,9 +14426,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4778.48937",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2016-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "72112.8619",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2016-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1208.96984",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10466,9 +14514,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5096.13848",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2016-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "81694.51025",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2016-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1341.84042",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10532,9 +14602,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5208.02895",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2016-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "116034.38414",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2016-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1251.39266",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10598,9 +14690,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5498.1061",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2016-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "136316.43397",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2016-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1311.2153",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10664,9 +14778,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5582.54517",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2016-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "135634.73331",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2016-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1324.26364",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10730,9 +14866,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5163.99417",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2016-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "114137.76825",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2016-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1326.67585",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10796,9 +14954,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4869.18666",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2016-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "99193.94367",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2016-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1353.16742",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10862,9 +15042,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5282.47073",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2016-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "86940.46241",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2016-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1363.84969",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10928,9 +15130,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5559.94079",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2016-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "118746.8419",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2016-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1453.88363",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -10994,9 +15218,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5399.56906",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2017-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "115332.80828",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2017-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1406.96716",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11060,9 +15306,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4882.63976",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2017-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "86822.18986",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2017-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1238.87247",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11126,9 +15394,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5303.37095",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2017-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "89364.62027",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2017-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1387.18475",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11192,9 +15482,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4888.06589",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2017-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "81335.3131",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2017-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1341.22069",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11258,9 +15570,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5038.25015",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2017-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "92776.54135",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2017-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1301.85842",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11324,9 +15658,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5233.53099",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2017-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "107508.32219",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2017-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1283.74953",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11390,9 +15746,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5526.6754",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2017-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "127697.82032",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2017-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1372.704",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11456,9 +15834,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5575.45969",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2017-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "119488.38491",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2017-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1362.99613",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11522,9 +15922,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4994.29649",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2017-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "98202.04611",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2017-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1331.50304",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11588,9 +16010,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5031.11592",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2017-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "89775.52365",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2017-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1214.12407",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11654,9 +16098,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5230.92637",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2017-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "90986.33924",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2017-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1304.68441",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11720,9 +16186,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5629.51145",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2017-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "106545.36665",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2017-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1380.90954",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11786,9 +16274,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5502.59686",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2018-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "119284.11471",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2018-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1341.30742",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11852,9 +16362,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4951.01487",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2018-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "82050.18241",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2018-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1274.09258",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11918,9 +16450,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5369.20589",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2018-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "80625.66254",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2018-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1366.75303",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -11984,9 +16538,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4827.56757",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2018-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "73346.00643",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2018-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1187.93664",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12050,9 +16626,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5083.27688",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2018-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "85227.3",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2018-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1382.62025",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12116,9 +16714,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5190.74362",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2018-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "101503.42674",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2018-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1299.83478",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12182,9 +16802,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5499.48728",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2018-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "115376.37644",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2018-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1369.6113",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12248,9 +16890,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5387.32077",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2018-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "115129.45572",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2018-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1367.05504",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12314,9 +16978,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4870.17395",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2018-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "96543.99239",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2018-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1327.90769",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12380,9 +17066,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4959.33006",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2018-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "87263.62736",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2018-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1273.09029",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12446,9 +17154,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4987.86563",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2018-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "92818.59372",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2018-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1330.84363",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12512,9 +17242,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5203.34022",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2018-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "100318.60014",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2018-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1446.08137",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12578,9 +17330,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5137.53199",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2019-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "100904.7043",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2019-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1389.93655",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12644,9 +17418,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4539.96277",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2019-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "79929.40881",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2019-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1292.57815",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12710,9 +17506,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4841.23103",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2019-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "78351.61989",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2019-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1422.49852",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12776,9 +17594,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4316.74516",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2019-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "59922.45969",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2019-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1254.00337",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12842,9 +17682,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4614.42421",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2019-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "71884.62525",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2019-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1341.83562",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12908,9 +17770,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4740.05515",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2019-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "78539.50426",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2019-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1328.26327",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -12974,9 +17858,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5115.29049",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2019-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "100770.78542",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2019-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1375.35966",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13040,9 +17946,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "5174.33767",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2019-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "94039.70636",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2019-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1393.1524",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13106,9 +18034,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4740.4414",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2019-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "85706.69196",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2019-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1367.61198",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13172,9 +18122,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4636.33257",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2019-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "66777.23093",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2019-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1141.0516",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13238,9 +18210,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4662.30018",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2019-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "75549.33857",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2019-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "983.53162",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13304,9 +18298,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4988.30064",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2019-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "72580.73606",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2019-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1182.89427",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13370,9 +18386,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4980.24957",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2020-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "65139.75937",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2020-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1147.5314",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13436,9 +18474,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4632.17367",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2020-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "56201.46779",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2020-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1230.17768",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13502,9 +18562,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4816.67716",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2020-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "50730.62847",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2020-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1465.16841",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13568,9 +18650,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4401.40269",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2020-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "40675.20198",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2020-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1378.9473",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13634,9 +18738,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4508.32457",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2020-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "46526.62632",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2020-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1362.26852",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13700,9 +18826,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4279.30333",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2020-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "65283.16993",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2020-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1274.12148",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13766,9 +18914,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4563.63235",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2020-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "89709.48262",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2020-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1331.28691",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13832,9 +19002,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4720.75114",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2020-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "91145.41119",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2020-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1323.0241",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13898,9 +19090,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4378.30544",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2020-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "68406.74534",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2020-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1288.00469",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -13964,9 +19178,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4329.22473",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2020-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "59804.58904",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2020-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1287.56105",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -14030,9 +19266,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4403.98035",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2020-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "61182.18639",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2020-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1398.78914",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -14096,9 +19354,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4697.59141",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2020-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "78587.62866",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2020-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1402.81632",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -14162,9 +19442,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4823.85644",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2021-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "81239.77891",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2021-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1346.78288",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -14228,9 +19530,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4258.10208",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2021-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "87470.49993",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2021-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1287.25045",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -14294,9 +19618,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4682.23945",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2021-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "61903.96388",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2021-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1241.83848",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -14360,9 +19706,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4250.48517",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2021-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "53956.13351",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2021-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1287.75473",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -14426,9 +19794,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4480.55076",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2021-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "63872.72048",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2021-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1334.53707",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -14492,9 +19882,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4557.32064",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2021-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "87264.60172",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2021-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1277.29158",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -14558,9 +19970,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4744.99805",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2021-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "101536.5367",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2021-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1350.69258",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -14624,9 +20058,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4784.21245",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2021-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "101854.5988",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2021-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1336.95799",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -14690,9 +20146,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4442.0753",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2021-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "78876.84017",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2021-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1343.21112",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -14756,9 +20234,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4275.13376",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2021-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "62572.1427",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2021-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1318.81622",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -14822,9 +20322,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4283.17944",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2021-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "57426.34728",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2021-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1365.57197",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -14888,9 +20410,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4670.07209",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2021-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "60024.59585",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2021-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1484.42193",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -14954,9 +20498,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4537.59467",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2022-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "87588.22693",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2022-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1470.14119",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -15020,9 +20586,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4202.7204",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2022-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "70966.37798",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2022-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1242.88441",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -15086,9 +20674,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4359.98769",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2022-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "61018.7735",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2022-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1286.33731",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -15152,9 +20762,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4078.38288",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2022-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "55329.13354",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2022-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1282.07857",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -15218,9 +20850,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4278.11057",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2022-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "62531.74438",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2022-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1327.05142",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -15284,9 +20938,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4417.42792",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2022-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "73463.10379",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2022-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1276.39022",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -15350,9 +21026,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4682.11883",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2022-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "86414.97062",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2022-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1341.4768",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -15416,9 +21114,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4584.99488",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2022-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "85214.64958",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2022-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1354.00976",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -15482,9 +21202,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4179.1352",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2022-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "64998.31931",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2022-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1329.38389",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -15548,9 +21290,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3992.71173",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2022-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "54228.45722",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2022-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1298.47185",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -15614,9 +21378,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4183.24678",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2022-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "56376.96293",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2022-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1396.71915",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -15680,9 +21466,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4352.88469",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2022-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "73380.89229",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2022-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1481.98443",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -15746,9 +21554,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4264.6154",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2023-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "61357.03269",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2023-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1420.005",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -15812,9 +21642,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3741.03417",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2023-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "46374.16021",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2023-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1301.543",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -15878,9 +21730,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3981.78741",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2023-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "50095.6027",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2023-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1441.86",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -15944,9 +21818,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3524.4742",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2023-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "40232.60466",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2023-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1355.521",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -16010,9 +21906,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3997.20205",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2023-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "43803.65904",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2023-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1345.291",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -16076,9 +21994,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3887.40294",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2023-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "57771.50047",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2023-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1293.384",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -16142,9 +22082,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4093.21365",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2023-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "78903.21656",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2023-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1296.089",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -16208,9 +22170,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4220.92752",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2023-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "78111.71337",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2023-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1266.944",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -16274,9 +22258,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3801.9016",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2023-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "59958.86512",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2023-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1314.594",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -16340,9 +22346,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3620.39763",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2023-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "50932.74264",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2023-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1419.91",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -16406,9 +22434,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3889.08538",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2023-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "51209.35616",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2023-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1439.638",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -16472,9 +22522,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4177.4509",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2023-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "56364.82369",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2023-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1472.619",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -16538,9 +22610,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4144.17377",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2024-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "75617.5277",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2024-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1398.953",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -16604,9 +22698,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3824.1455",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2024-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "44137.43221",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2024-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1302.748",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -16670,9 +22786,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3892.87813",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2024-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "38505.27471",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2024-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1359.485",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -16736,9 +22874,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3572.21328",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2024-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "37245.8778",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2024-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1279.704",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -16802,9 +22962,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3858.00395",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2024-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "45812.36607",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2024-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1246.269",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -16868,9 +23050,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3891.52056",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2024-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "61338.66076",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2024-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1201.904",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -16934,9 +23138,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4070.59919",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2024-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "71565.35794",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2024-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1217.524",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17000,9 +23226,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4136.09735",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2024-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "68760.46706",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2024-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1227.246",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17066,9 +23314,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3784.68914",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2024-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "54558.65201",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2024-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1201.454",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17132,9 +23402,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3481.82226",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2024-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "46889.6963",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2024-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1261.078",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17198,9 +23490,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3763.34779",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2024-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "44924.31891",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2024-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1317.493",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17264,9 +23578,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4002.17808",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2024-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "62800.28918",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2024-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1393.282",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17330,9 +23666,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4006.22799",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2025-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "82936.7173",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2025-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1409.783",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17396,9 +23754,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3711.661",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2025-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "62127.87907",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2025-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1234.14",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17462,9 +23842,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3805.6364",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2025-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "49120.64181",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2025-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1303.782",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17528,9 +23930,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3396.66101",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2025-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "45545.41592",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2025-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1329.581",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17594,9 +24018,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3571.24581",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2025-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "48565.73276",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2025-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1284.62",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17660,9 +24106,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3782.83802",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2025-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "64293.90836",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2025-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1264.984",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17726,9 +24194,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4073.78157",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2025-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "80015.19521",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2025-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1276",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17792,9 +24282,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4004.73526",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2025-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "69563.49371",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2025-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1272.039",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17858,9 +24370,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3643.81957",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2025-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "58161.40218",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2025-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1238.078",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17924,9 +24458,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3540.80371",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2025-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "53735.36054",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2025-10",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1330.645",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -17990,9 +24546,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3750.59352",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2025-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "54248.15979",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2025-11",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1299.587",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18056,9 +24634,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4004.74863",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2025-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "66614.58513",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2025-12",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1384.263",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18122,9 +24722,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4014.09909",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "72396.07647",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-01",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1478.75178",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18188,9 +24810,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3626.4752",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "55695.75363",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-02",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1317.09094",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18254,9 +24898,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3681.06776",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "43696.27772",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-03",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1382.28088",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18320,9 +24986,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3158.93505",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "39660.55815",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-04",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1280.20402",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18386,9 +25074,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3683.16275",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "45048.75159",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-05",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1286.27978",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18452,9 +25162,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3693.71038",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "55534.4346",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-06",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1310.96281",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18518,9 +25250,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4011.40823",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "75639.31679",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-07",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1347.25322",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18584,9 +25338,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "4048.75881",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "70937.35658",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-08",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1363.40896",
                 "generation-units": "thousand megawatthours"
             },
             {
@@ -18650,9 +25426,31 @@ const rawData: RawDataStructure = deepFreeze(
                 "stateDescription": "U.S. Total",
                 "sectorid": "99",
                 "sectorDescription": "All Sectors",
+                "fueltypeid": "BIO",
+                "fuelTypeDescription": "biomass",
+                "generation": "3691.82656",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
                 "fueltypeid": "COW",
                 "fuelTypeDescription": "all coal products",
                 "generation": "64285.20314",
+                "generation-units": "thousand megawatthours"
+            },
+            {
+                "period": "2026-09",
+                "location": "US",
+                "stateDescription": "U.S. Total",
+                "sectorid": "99",
+                "sectorDescription": "All Sectors",
+                "fueltypeid": "GEO",
+                "fuelTypeDescription": "geothermal",
+                "generation": "1360.25342",
                 "generation-units": "thousand megawatthours"
             },
             {
