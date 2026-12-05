@@ -1,3 +1,6 @@
+function deepFreeze<K, V>(obj: Map<K, V>): ReadonlyMap<K, V>;
+function deepFreeze<T>(obj: Set<T>): ReadonlySet<T>;
+function deepFreeze<T>(obj: T): Readonly<T>;
 function deepFreeze<T>(obj: T): T {
     if (obj === null || typeof obj !== "object") {
         return obj;

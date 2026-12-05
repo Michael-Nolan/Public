@@ -26,7 +26,7 @@ interface Layout {
   shapes?: object[];
 }
 
-function toTraces(data: Map<string, ProcessedResult>, extra: Partial<Trace> = {}): Trace[] {
+function toTraces(data: SeriesMap, extra: Partial<Trace> = {}): Trace[] {
   const traces: Trace[] = [];
   structuredClone(data).forEach((value) => {
     traces.push({ ...value, type: "scatter", ...extra });
@@ -34,16 +34,16 @@ function toTraces(data: Map<string, ProcessedResult>, extra: Partial<Trace> = {}
   return traces;
 }
 
-function plotNetGen(name: string, data: Map<string, ProcessedResult>, plotTitle: string): void {
+function plotNetGen(name: string, data: SeriesMap, plotTitle: string): void {
   Plotly.newPlot(name, toTraces(data), buildLayout(name, plotTitle), makePlotConfig());
 }
 
-function plotPercentGen(name: string, data: Map<string, ProcessedResult>, plotTitle: string): void {
+function plotPercentGen(name: string, data: SeriesMap, plotTitle: string): void {
   const traces = toTraces(data, { groupnorm: "percent", stackgroup: "one" });
   Plotly.newPlot(name, traces, buildLayout(name, plotTitle), makePlotConfig());
 }
 
-function plotPercentGrowth(name: string, data: Map<string, ProcessedResult>, plotTitle: string): void {
+function plotPercentGrowth(name: string, data: SeriesMap, plotTitle: string): void {
   const layout = buildLayout(name, plotTitle);
   layout.yaxis.tickformat = '.2%';
   Plotly.newPlot(name, toTraces(data), layout, makePlotConfig());
