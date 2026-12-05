@@ -28,6 +28,7 @@ function makePlotConfig() {
         scrollZoom: true
     };
 }
+const latestPeriod = rawData.response.data.reduce((latest, record) => (record.period > latest ? record.period : latest), "");
 function buildLayout(divName, plotTitle) {
     // Only add presidency overlays for plots that are not percent generation
     const excludeOverlay = [plotPercentGenDiv];
@@ -38,7 +39,7 @@ function buildLayout(divName, plotTitle) {
         { start: '2009-01', end: '2017-01', color: blue }, // Obama (D)
         { start: '2017-01', end: '2021-01', color: red }, // Trump (R)
         { start: '2021-01', end: '2025-01', color: blue }, // Biden (D)
-        { start: '2025-01', end: '2026-09', color: red }, // Trump (R)
+        { start: '2025-01', end: latestPeriod, color: red }, // Trump (R)
     ];
     const shapes = presidencies.map(p => ({
         type: 'rect',
