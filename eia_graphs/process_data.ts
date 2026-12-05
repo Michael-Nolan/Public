@@ -383,7 +383,7 @@ function plotAll(): void {
 
 
   plotNetGen(plotForecastDiv, extendDataByGrowth(rollingData12, 5, forcastLookbackWindow), "Five Year Forecasted Net Generation by Source: Based on " + getForecastText());
-  calculateCAGRGrowth(rollingData12);
+  renderCAGRTable();
 }
 
 
@@ -452,60 +452,47 @@ function getForecastText(): string {
 }
 
 
-function calculateCAGRGrowth(data: Map<string, ProcessedResult>): void {
-  const lookbacks = [1, 12, 24, 36]
+// Sources shown in the growth table, in row order. The table always shows the
+// individual sources, whichever Group By option is selected.
+const cagrTableSources = deepFreeze(['Solar', 'Wind', 'Natural Gas', 'Coal', 'Hydroelectric', 'Nuclear']);
 
-  data.forEach((value, key) => {
-    const y = value.y.slice();
-    const len = y.length;
-    // CAGR = (Ending Value / Beginning Value)^(1 / Number of Periods) - 1.
-    lookbacks.forEach((lookback) => {
+// Lookback months for each table column, in the same order as the header in index.html.
+const cagrTableLookbacks = deepFreeze([36, 24, 12, 1]);
 
-      const startIndex = len - 1 - lookback;
-      const startVal = y[startIndex];
-      const endVal = y[len - 1];
+// Annualized growth over the last `lookback` months, formatted like "12.34%".
+// CAGR = (Ending Value / Beginning Value)^(1 / Number of Years) - 1.
+function formatCAGR(y: number[], lookback: number): string {
+  const endVal = y[y.length - 1];
+  const startVal = y[y.length - 1 - lookback];
+  assertNotUndefined(endVal)
+  assertNotUndefined(startVal)
 
-      assertNotUndefined(endVal)
-      assertNotUndefined(startVal)
+  const years = lookback / 12
+  return ((Math.pow(endVal / startVal, 1 / years) - 1) * 100).toFixed(2) + "%";
+}
 
-      const periods: number = lookback / 12
-      const cagr = ((Math.pow(endVal / startVal, 1 / periods) - 1) * 100).toFixed(2) + "%";
+function renderCAGRTable(): void {
+  const rolling12 = convertToRolling(allSourceData, 12);
+  const tbody = assertNotNull(document.getElementById("cagrTableBody"));
 
+  const rows = cagrTableSources.map((source) => {
+    const series = rolling12.get(source);
+    assertNotUndefined(series)
 
-      if (key == "Solar" && lookback == 1) { document.getElementById('CAGR_SOLAR_1')!.textContent = cagr; }
-      if (key == "Solar" && lookback == 12) { document.getElementById('CAGR_SOLAR_12')!.textContent = cagr; }
-      if (key == "Solar" && lookback == 24) { document.getElementById('CAGR_SOLAR_24')!.textContent = cagr; }
-      if (key == "Solar" && lookback == 36) { document.getElementById('CAGR_SOLAR_36')!.textContent = cagr; }
+    const row = document.createElement("tr");
+    const nameCell = document.createElement("td");
+    const bold = document.createElement("b");
+    bold.textContent = source;
+    nameCell.append(bold);
+    row.append(nameCell);
 
-
-      if (key == "Wind" && lookback == 1) { document.getElementById('CAGR_WIND_1')!.textContent = cagr; }
-      if (key == "Wind" && lookback == 12) { document.getElementById('CAGR_WIND_12')!.textContent = cagr; }
-      if (key == "Wind" && lookback == 24) { document.getElementById('CAGR_WIND_24')!.textContent = cagr; }
-      if (key == "Wind" && lookback == 36) { document.getElementById('CAGR_WIND_36')!.textContent = cagr; }
-
-
-      if (key == "Coal" && lookback == 1) { document.getElementById('CAGR_COAL_1')!.textContent = cagr; }
-      if (key == "Coal" && lookback == 12) { document.getElementById('CAGR_COAL_12')!.textContent = cagr; }
-      if (key == "Coal" && lookback == 24) { document.getElementById('CAGR_COAL_24')!.textContent = cagr; }
-      if (key == "Coal" && lookback == 36) { document.getElementById('CAGR_COAL_36')!.textContent = cagr; }
-
-
-      if (key == "Hydroelectric" && lookback == 1) { document.getElementById('CAGR_HYDRO_1')!.textContent = cagr; }
-      if (key == "Hydroelectric" && lookback == 12) { document.getElementById('CAGR_HYDRO_12')!.textContent = cagr; }
-      if (key == "Hydroelectric" && lookback == 24) { document.getElementById('CAGR_HYDRO_24')!.textContent = cagr; }
-      if (key == "Hydroelectric" && lookback == 36) { document.getElementById('CAGR_HYDRO_36')!.textContent = cagr; }
-
-
-      if (key == "Nuclear" && lookback == 1) { document.getElementById('CAGR_NUCLEAR_1')!.textContent = cagr; }
-      if (key == "Nuclear" && lookback == 12) { document.getElementById('CAGR_NUCLEAR_12')!.textContent = cagr; }
-      if (key == "Nuclear" && lookback == 24) { document.getElementById('CAGR_NUCLEAR_24')!.textContent = cagr; }
-      if (key == "Nuclear" && lookback == 36) { document.getElementById('CAGR_NUCLEAR_36')!.textContent = cagr; }
-
-
-      if (key == "Natural Gas" && lookback == 1) { document.getElementById('CAGR_NATGAS_1')!.textContent = cagr; }
-      if (key == "Natural Gas" && lookback == 12) { document.getElementById('CAGR_NATGAS_12')!.textContent = cagr; }
-      if (key == "Natural Gas" && lookback == 24) { document.getElementById('CAGR_NATGAS_24')!.textContent = cagr; }
-      if (key == "Natural Gas" && lookback == 36) { document.getElementById('CAGR_NATGAS_36')!.textContent = cagr; }
+    cagrTableLookbacks.forEach((lookback) => {
+      const cell = document.createElement("td");
+      cell.textContent = formatCAGR(series.y, lookback);
+      row.append(cell);
     });
+    return row;
   });
+
+  tbody.replaceChildren(...rows);
 }
