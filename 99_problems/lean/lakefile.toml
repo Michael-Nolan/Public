@@ -1,0 +1,11 @@
+name = "ninety_nine_problems"
+defaultTargets = ["Problems"]
+
+[[lean_lib]]
+name = "Problems"
+globs = ["Problems.+"]
+
+[[require]]
+name = "leanfmt"
+git = "https://github.com/duckki/leanfmt.git"
+rev = "v1.0.2"

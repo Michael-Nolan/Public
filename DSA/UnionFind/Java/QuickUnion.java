@@ -1,5 +1,3 @@
-package com.languagelatte.dsa.union_find;
-
 // The name "QuickUnion" is a little misleading.
 // For this naive approach, the word "Quick" is not referring to runtime complexity.
 // The word "Quick" is referring to the simplicity of the code.

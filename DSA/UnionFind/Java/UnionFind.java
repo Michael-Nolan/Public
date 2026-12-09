@@ -1,5 +1,3 @@
-package com.languagelatte.dsa.union_find;
-
 public sealed interface UnionFind permits QuickFind, QuickUnion {
   public void union(int a, int b);
 

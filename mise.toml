@@ -3,6 +3,7 @@ node = "22"
 go = "1.22.3"
 rust = "stable"
 java = "temurin-26.0.1"
+"github:leanprover/elan" = { version = "4.5.0", rename_exe = "elan" }
 gleam = "1.16.0"
 gh = "latest"
 "npm:typescript" = "latest"
@@ -10,7 +11,6 @@ gh = "latest"
 # AI tools.
 "npm:@openai/codex" = "latest"
 claude = "latest"
-
 
 [settings]
 # Ensures mise doesn't prompt for confirmation during the docker build

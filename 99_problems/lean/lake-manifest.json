@@ -1,0 +1,16 @@
+{"version": "1.2.0",
+ "packagesDir": ".lake/packages",
+ "packages":
+ [{"url": "https://github.com/duckki/leanfmt.git",
+   "type": "git",
+   "subDir": null,
+   "scope": "",
+   "rev": "f968d27b19f32cb09f463198db45699220fb394b",
+   "name": "leanfmt",
+   "manifestFile": "lake-manifest.json",
+   "inputRev": "v1.0.2",
+   "inherited": false,
+   "configFile": "lakefile.toml"}],
+ "name": "ninety_nine_problems",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}

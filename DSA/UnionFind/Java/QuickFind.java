@@ -1,5 +1,3 @@
-package com.languagelatte.dsa.union_find;
-
 public final class QuickFind implements UnionFind {
 
   private int count;
